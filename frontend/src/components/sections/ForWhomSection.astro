@@ -1,4 +1,5 @@
 ---
+import { IRK_URL } from "../../config/rekrutacja";
 const personas = [
     { icon: "leaderboard", title: "Menedżerowie marketingu", desc: "Kadra zarządzająca z obszaru marketingu i mediów, która chce opierać strategie na twardej wiedzy o zachowaniach klientów, nie na przeczuciu." },
     { icon: "campaign", title: "Specjaliści marketingu i promocji", desc: "Pracownicy działów marketingu, promocji i komunikacji oraz rzecznicy prasowi, którzy chcą podnieść skuteczność swoich działań." },
@@ -13,7 +14,7 @@ const benefits = [
     "Nauczysz się budować lojalność i zaufanie do marki",
     "Zaprojektujesz doświadczenia klienta (CX) oparte na danych",
 ];
-const irk = "https://irk.usos.pwr.edu.pl/pl/offer/PDS_2025_2026/programme/PDS-PKMP-000P-NNPW2/?from=field:PKM";
+const irk = IRK_URL;
 ---
 
 <section class="max-w-[1280px] mx-auto px-6 lg:px-20 pt-16 pb-8">
@@ -49,6 +50,28 @@ const irk = "https://irk.usos.pwr.edu.pl/pl/offer/PDS_2025_2026/programme/PDS-PK
                 <p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">{p.desc}</p>
             </div>
         ))}
+    </div>
+</section>
+
+<!-- Studia podyplomowe Wrocław (frazy lokalne; tryb online, więc bez cienkiego landingu) -->
+<section class="max-w-[1280px] mx-auto px-6 lg:px-20 py-8">
+    <div class="bg-white dark:bg-[#1a0c0c] border border-[#e6dbdb] dark:border-[#3d2a2a] rounded-2xl p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2">
+            <h2 class="text-2xl font-black mb-3 text-[#181111] dark:text-white">Studia podyplomowe we Wrocławiu, które zrobisz z dowolnego miejsca</h2>
+            <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-3">
+                Studia prowadzi Politechnika Wrocławska, ale zajęcia odbywają się w całości online. Jeśli
+                mieszkasz we Wrocławiu, zyskujesz dyplom uczelni z Twojego miasta bez dojazdów na zjazdy.
+                Jeśli mieszkasz gdzie indziej, do Wrocławia przyjeżdżasz tylko raz, na egzamin końcowy.
+            </p>
+            <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                Dla osób, które szukają studiów podyplomowych z marketingu we Wrocławiu, to połączenie marki
+                Politechniki Wrocławskiej z elastycznością nauki zdalnej.
+            </p>
+        </div>
+        <div class="flex flex-col gap-3 justify-center">
+            <a class="bg-primary hover:bg-red-700 text-white px-6 py-3 rounded-lg font-bold text-center transition-all" href="/studia-online/">Jak wyglądają studia online</a>
+            <a class="border border-primary/30 text-primary hover:bg-primary/5 px-6 py-3 rounded-lg font-bold text-center transition-all" href="/rekrutacja/">Rekrutacja</a>
+        </div>
     </div>
 </section>
 
