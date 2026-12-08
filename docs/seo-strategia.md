@@ -4,7 +4,7 @@
 **Data:** 2026-06-19
 **Horyzont:** 6 miesięcy (lipiec 2026 — grudzień 2026), z perspektywą 12-miesięczną
 **Cel biznesowy:** wypełnić edycję 2026/2027 i zbudować markę programu jako rozpoznawalnego w polskim ekosystemie podyplomowych studiów marketingowych
-**Powiązane:** [seo-briefy-faza2.md](seo-briefy-faza2.md) — gotowe briefy content; źródło prawdy o programie: memory `program-source-of-truth`
+**Powiązane:** [seo-briefy-faza2.md](seo-briefy-faza2.md) — gotowe briefy content; [mapa-tematyczna.md](mapa-tematyczna.md) — mapa klastrów i plan w falach (2026-12-08); źródło prawdy o programie: memory `program-source-of-truth`
 
 ---
 

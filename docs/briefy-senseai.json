@@ -1,0 +1,4551 @@
+{
+ "site": "psychologiamarketingu.edu.pl",
+ "content_type": "generic",
+ "briefs": [
+  {
+   "title": "Perswazja: co to jest, techniki i przykłady w reklamie",
+   "target_keyword": "perswazja",
+   "slug": "perswazja",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P0",
+   "search_intent": "informational",
+   "angle": "Filar klastra: prosta definicja na górze (część szukających to uczniowie), potem akademicka głębia — model ELM, techniki, reklama, etyka",
+   "format": "poradnik",
+   "word_count_min": 2500,
+   "word_count_max": 3500,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Perswazja – definicja w prostych słowach",
+     "notes": "Definicja w 1–2 zdaniach, etymologia, czym różni się od informowania"
+    },
+    {
+     "level": "h2",
+     "text": "Jak działa perswazja: model prawdopodobieństwa elaboracji (ELM)",
+     "notes": "Ścieżka centralna i peryferyjna, przykłady z reklamy dla każdej"
+    },
+    {
+     "level": "h2",
+     "text": "Techniki perswazji",
+     "notes": "Tabela: technika | na czym polega | przykład z marketingu. Reguły Cialdiniego tylko skrótowo z linkiem do artykułu o Cialdinim"
+    },
+    {
+     "level": "h3",
+     "text": "Perswazja racjonalna i emocjonalna"
+    },
+    {
+     "level": "h3",
+     "text": "Techniki sekwencyjne: stopa w drzwiach, drzwiami w twarz"
+    },
+    {
+     "level": "h2",
+     "text": "Perswazja w reklamie – przykłady"
+    },
+    {
+     "level": "h2",
+     "text": "Perswazja a manipulacja: gdzie przebiega granica",
+     "notes": "Krótko, z linkiem do osobnego artykułu"
+    },
+    {
+     "level": "h2",
+     "text": "Jak rozpoznać perswazję i się jej oprzeć"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Techniki wpływu społecznego” oraz „Perswazyjność reklamy”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest perswazja w prostych słowach?"
+    },
+    {
+     "question": "Jakie są rodzaje perswazji?"
+    },
+    {
+     "question": "Czym różni się perswazja od manipulacji?"
+    },
+    {
+     "question": "Czy perswazja jest etyczna?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "perswazja co to",
+     "volume": 1900
+    },
+    {
+     "keyword": "co to perswazja",
+     "volume": 700
+    },
+    {
+     "keyword": "co to jest perswazja",
+     "volume": 300
+    },
+    {
+     "keyword": "perswazja definicja",
+     "volume": 90
+    },
+    {
+     "keyword": "perswazja przykłady"
+    },
+    {
+     "keyword": "perswazja w reklamie",
+     "volume": 50
+    }
+   ],
+   "key_points": [
+    "Model ELM (Petty i Cacioppo) jako oś merytoryczna artykułu",
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "zasady Cialdiniego",
+     "url": "https://psychologiamarketingu.edu.pl/blog/zasady-cialdiniego-marketing/",
+     "status": "live"
+    },
+    {
+     "anchor": "psychologia marketingu",
+     "url": "https://psychologiamarketingu.edu.pl/blog/psychologia-marketingu-umysl-klienta/",
+     "status": "live"
+    },
+    {
+     "anchor": "perswazja a manipulacja",
+     "target_title": "Perswazja a manipulacja",
+     "status": "planned"
+    },
+    {
+     "anchor": "społeczny dowód słuszności",
+     "target_title": "Społeczny dowód słuszności",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Techniki wpływu społecznego",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Perswazja: co to jest? Techniki i przykłady",
+    "description": "Czym jest perswazja, jak działa (model ELM), jakie techniki stosuje reklama i gdzie kończy się perswazja, a zaczyna manipulacja."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K2 Perswazja",
+   "role": "pillar",
+   "phase": "fala-1",
+   "entities_to_cover": [
+    {
+     "name": "model prawdopodobieństwa elaboracji",
+     "importance": "must_mention"
+    },
+    {
+     "name": "Robert Cialdini",
+     "importance": "should_mention"
+    }
+   ]
+  },
+  {
+   "title": "Ekonomia behawioralna: co to jest i jak wykorzystuje ją marketing",
+   "target_keyword": "ekonomia behawioralna",
+   "slug": "ekonomia-behawioralna",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P0",
+   "search_intent": "informational",
+   "angle": "Nadfilar dla klastrów błędów poznawczych i marketingu behawioralnego: od założeń ekonomii klasycznej do praktyki marketingowej",
+   "format": "poradnik",
+   "word_count_min": 2500,
+   "word_count_max": 3500,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest ekonomia behawioralna",
+     "notes": "Kontrast z homo oeconomicus"
+    },
+    {
+     "level": "h2",
+     "text": "Najważniejsi badacze i ich odkrycia",
+     "notes": "Kahneman i Tversky (teoria perspektywy), Thaler (nudge, księgowanie mentalne), Simon (ograniczona racjonalność)"
+    },
+    {
+     "level": "h2",
+     "text": "Kluczowe pojęcia ekonomii behawioralnej",
+     "notes": "Tabela: pojęcie | definicja | przykład z zakupów — awersja do straty, efekt posiadania, księgowanie mentalne, efekt domyślności, zakotwiczenie"
+    },
+    {
+     "level": "h2",
+     "text": "Ekonomia behawioralna w marketingu – przykłady"
+    },
+    {
+     "level": "h2",
+     "text": "Nudge, czyli architektura wyboru",
+     "notes": "Skrót z linkiem do artykułu o nudge"
+    },
+    {
+     "level": "h2",
+     "text": "Książki o ekonomii behawioralnej na start",
+     "notes": "Tylko pozycje potwierdzone w researchu"
+    },
+    {
+     "level": "h2",
+     "text": "Gdzie studiować ekonomię behawioralną",
+     "notes": "Uczciwie: programy ekonomiczne i psychologiczne; nasz kierunek jako ujęcie marketingowe"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Badania zachowań konsumenckich” oraz „Zachowania nabywcze”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Czym zajmuje się ekonomia behawioralna?"
+    },
+    {
+     "question": "Kto jest twórcą ekonomii behawioralnej?"
+    },
+    {
+     "question": "Jakie są przykłady ekonomii behawioralnej?"
+    },
+    {
+     "question": "Czym różni się ekonomia behawioralna od klasycznej?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "ekonomia behawioralna co to",
+     "volume": 50
+    },
+    {
+     "keyword": "ekonomia behawioralna studia",
+     "volume": 40
+    },
+    {
+     "keyword": "ekonomia behawioralna książki",
+     "volume": 20
+    },
+    {
+     "keyword": "ekonomia behawioralna przykłady"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "dane behawioralne",
+     "url": "https://psychologiamarketingu.edu.pl/blog/marketing-behawioralny-analiza-zachowan/",
+     "status": "live"
+    },
+    {
+     "anchor": "heurystyki",
+     "target_title": "Heurystyki",
+     "status": "planned"
+    },
+    {
+     "anchor": "nudge",
+     "target_title": "Nudge",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Badania zachowań konsumenckich",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Ekonomia behawioralna: co to jest? Przykłady",
+    "description": "Ekonomia behawioralna wyjaśnia, dlaczego ludzie nie decydują racjonalnie. Kahneman, Thaler, nudge i przykłady z marketingu."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K4 Ekonomia behawioralna",
+   "role": "pillar",
+   "phase": "fala-1",
+   "entities_to_cover": [
+    {
+     "name": "Daniel Kahneman",
+     "importance": "must_mention"
+    },
+    {
+     "name": "Richard Thaler",
+     "importance": "must_mention"
+    },
+    {
+     "name": "teoria perspektywy",
+     "importance": "must_mention"
+    },
+    {
+     "name": "Herbert Simon",
+     "importance": "should_mention"
+    }
+   ]
+  },
+  {
+   "title": "Heurystyki: czym są i jak wpływają na decyzje zakupowe",
+   "target_keyword": "heurystyki",
+   "slug": "heurystyki",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P0",
+   "search_intent": "informational",
+   "angle": "Heurystyki jako mechanizm, z którego wyrastają błędy poznawcze — z przykładami decyzji zakupowych",
+   "format": "poradnik",
+   "word_count_min": 2000,
+   "word_count_max": 3000,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Heurystyka – co to jest",
+     "notes": "Definicja + skąd pojęcie (Tversky i Kahneman 1974)"
+    },
+    {
+     "level": "h2",
+     "text": "Rodzaje heurystyk",
+     "notes": "Tabela: heurystyka | jak działa | przykład w marketingu"
+    },
+    {
+     "level": "h3",
+     "text": "Heurystyka dostępności"
+    },
+    {
+     "level": "h3",
+     "text": "Heurystyka reprezentatywności"
+    },
+    {
+     "level": "h3",
+     "text": "Heurystyka zakotwiczenia i dostosowania"
+    },
+    {
+     "level": "h3",
+     "text": "Heurystyka afektu"
+    },
+    {
+     "level": "h2",
+     "text": "Heurystyki a błędy poznawcze",
+     "notes": "Związek i różnica; link do listy błędów poznawczych"
+    },
+    {
+     "level": "h2",
+     "text": "Heurystyki w marketingu i sprzedaży"
+    },
+    {
+     "level": "h2",
+     "text": "Kiedy heurystyki pomagają, a kiedy szkodzą",
+     "notes": "Ujęcie Gigerenzera (szybkie i oszczędne heurystyki) jako kontrapunkt"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Wprowadzenie do psychologii konsumenta” oraz „Zachowania nabywcze”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest heurystyka w psychologii?"
+    },
+    {
+     "question": "Jakie są rodzaje heurystyk?"
+    },
+    {
+     "question": "Czym różnią się heurystyki od błędów poznawczych?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "heurystyki poznawcze",
+     "volume": 70
+    },
+    {
+     "keyword": "heurystyka co to"
+    },
+    {
+     "keyword": "heurystyka dostępności"
+    },
+    {
+     "keyword": "heurystyka zakotwiczenia"
+    },
+    {
+     "keyword": "heurystyka reprezentatywności"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    },
+    {
+     "text": "Nielsen",
+     "kind": "term",
+     "reason": "heurystyki Nielsena to osobny artykuł (UX) — tu tylko psychologia poznawcza"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "efekt zakotwiczenia",
+     "target_title": "Efekt zakotwiczenia",
+     "status": "planned"
+    },
+    {
+     "anchor": "ekonomia behawioralna",
+     "target_title": "Ekonomia behawioralna",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Wprowadzenie do psychologii konsumenta",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Heurystyki: czym są? Rodzaje i przykłady",
+    "description": "Heurystyki to skróty myślowe, które przyspieszają decyzje i prowadzą do błędów. Rodzaje heurystyk i ich rola w marketingu."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "pillar",
+   "phase": "fala-1"
+  },
+  {
+   "title": "Psychologia sprzedaży: jak klienci podejmują decyzje i jak to wykorzystać",
+   "target_keyword": "psychologia sprzedaży",
+   "slug": "psychologia-sprzedazy",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P0",
+   "search_intent": "informational",
+   "angle": "Praktyczna psychologia sprzedaży: od mechanizmów decyzji klienta do rozmowy handlowej i negocjacji, B2C i B2B",
+   "format": "poradnik",
+   "word_count_min": 2000,
+   "word_count_max": 3000,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest psychologia sprzedaży"
+    },
+    {
+     "level": "h2",
+     "text": "Jak klient podejmuje decyzję zakupową",
+     "notes": "Etapy decyzji, emocje vs racjonalizacja; link do psychologii konsumenta"
+    },
+    {
+     "level": "h2",
+     "text": "Techniki psychologii sprzedaży",
+     "notes": "Tabela: technika | mechanizm | przykład rozmowy"
+    },
+    {
+     "level": "h2",
+     "text": "Psychologia sprzedaży w B2B"
+    },
+    {
+     "level": "h2",
+     "text": "Psychologia negocjacji z klientem"
+    },
+    {
+     "level": "h2",
+     "text": "Obiekcje klienta i jak na nie odpowiadać"
+    },
+    {
+     "level": "h2",
+     "text": "Książki o psychologii sprzedaży",
+     "notes": "W tym „Psychologia sprzedaży” Briana Tracy'ego — opis tylko na podstawie researchu"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Psychologia sprzedaży, negocjacji i mediacji z klientem” oraz „Motywacje konsumenckie”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Na czym polega psychologia sprzedaży?"
+    },
+    {
+     "question": "Jakie techniki sprzedażowe wykorzystują psychologię?"
+    },
+    {
+     "question": "Czy warto przeczytać „Psychologię sprzedaży” Briana Tracy'ego?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "psychologia sprzedaży i marketingu",
+     "volume": 40
+    },
+    {
+     "keyword": "psychologia sprzedaży w praktyce"
+    },
+    {
+     "keyword": "brian tracy psychologia sprzedaży",
+     "volume": 100
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    },
+    {
+     "text": "Nie przedstawiaj technik manipulacyjnych jako rekomendowanych",
+     "kind": "rule"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "psychologia konsumenta",
+     "url": "https://psychologiamarketingu.edu.pl/blog/psychologia-konsumenta-decyzje-zakupowe/",
+     "status": "live"
+    },
+    {
+     "anchor": "zasady Cialdiniego",
+     "url": "https://psychologiamarketingu.edu.pl/blog/zasady-cialdiniego-marketing/",
+     "status": "live"
+    },
+    {
+     "anchor": "reguła wzajemności",
+     "target_title": "Reguła wzajemności",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Psychologia sprzedaży, negocjacji i mediacji z klientem",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Psychologia sprzedaży: zasady i techniki",
+    "description": "Psychologia sprzedaży w praktyce: mechanizmy decyzji klienta, techniki w B2C i B2B, negocjacje oraz książki warte lektury."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K3 Psychologia sprzedaży",
+   "role": "spoke",
+   "phase": "fala-1"
+  },
+  {
+   "title": "Targetowanie behawioralne: jak działa reklama behawioralna",
+   "target_keyword": "targetowanie behawioralne",
+   "slug": "targetowanie-behawioralne",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P0",
+   "search_intent": "informational",
+   "angle": "Wyjaśnienie technologii i mechanizmu targetowania behawioralnego dla marketera, z granicami prawnymi i etycznymi",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Targetowanie behawioralne – definicja"
+    },
+    {
+     "level": "h2",
+     "text": "Na jakich danych opiera się reklama behawioralna",
+     "notes": "Rodzaje danych behawioralnych; link do artykułu o danych behawioralnych"
+    },
+    {
+     "level": "h2",
+     "text": "Jak działa targetowanie behawioralne krok po kroku"
+    },
+    {
+     "level": "h2",
+     "text": "Przykłady reklamy behawioralnej",
+     "notes": "Retargeting, rekomendacje, mailing behawioralny"
+    },
+    {
+     "level": "h2",
+     "text": "Targetowanie behawioralne a prywatność i RODO",
+     "notes": "Tylko stan prawny potwierdzony w źródłach; bez porad prawnych"
+    },
+    {
+     "level": "h2",
+     "text": "Co dalej bez plików cookie stron trzecich",
+     "notes": "Dane first-party, targetowanie kontekstowe"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Zachowania nabywcze” oraz „Nowoczesne trendy w pozyskiwaniu wiedzy o konsumentach”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Na czym polega targetowanie behawioralne?"
+    },
+    {
+     "question": "Czym różni się targetowanie behawioralne od kontekstowego?"
+    },
+    {
+     "question": "Czy reklama behawioralna jest zgodna z RODO?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "reklama behawioralna"
+    },
+    {
+     "keyword": "reklama targetowana behawioralnie"
+    },
+    {
+     "keyword": "reklamy behawioralne"
+    },
+    {
+     "keyword": "mailing behawioralny"
+    }
+   ],
+   "key_points": [
+    "Artykuł przejmuje frazy o targetowaniu i reklamie behawioralnej od strony /marketing-behawioralny/ — tam link wyłącznie anchorem „studia z marketingu behawioralnego”",
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    },
+    {
+     "text": "Nie podawaj dat wycofania plików cookie ani stanu przepisów bez źródła z researchu",
+     "kind": "rule"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "dane behawioralne",
+     "url": "https://psychologiamarketingu.edu.pl/blog/marketing-behawioralny-analiza-zachowan/",
+     "status": "live"
+    },
+    {
+     "anchor": "studia z marketingu behawioralnego",
+     "url": "https://psychologiamarketingu.edu.pl/marketing-behawioralny/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Zachowania nabywcze",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Targetowanie behawioralne: jak działa?",
+    "description": "Czym jest targetowanie i reklama behawioralna, na jakich danych się opiera, co zmienia koniec plików cookie stron trzecich i co mówi RODO."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu",
+    "Informacje prawne (RODO, ePrivacy, DSA) wyłącznie ze źródeł; bez porad prawnych"
+   ],
+   "cluster": "K4 Ekonomia behawioralna",
+   "role": "spoke",
+   "phase": "fala-1"
+  },
+  {
+   "title": "Studia podyplomowe z psychologii: co dają i czy zostaniesz psychologiem",
+   "target_keyword": "studia podyplomowe psychologia",
+   "slug": "studia-podyplomowe-z-psychologii",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P0",
+   "search_intent": "commercial investigation",
+   "angle": "Uczciwa odpowiedź na intencję: podyplomówka nie daje uprawnień psychologa; co dają studia z psychologii stosowanej (marketing, biznes, HR) i jak wybrać",
+   "format": "przewodnik z porównaniem i FAQ",
+   "word_count_min": 2000,
+   "word_count_max": 3000,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czy po studiach podyplomowych można zostać psychologiem?",
+     "notes": "Odpowiedź wprost: nie — do wykonywania zawodu potrzebne są jednolite studia magisterskie z psychologii. Podstawa prawna tylko ze źródeł"
+    },
+    {
+     "level": "h2",
+     "text": "Co dają studia podyplomowe z psychologii"
+    },
+    {
+     "level": "h2",
+     "text": "Rodzaje studiów podyplomowych z psychologii stosowanej",
+     "notes": "Tabela: obszar (marketing i komunikacja, zarządzanie i HR, edukacja, sprzedaż) | dla kogo | czego się uczysz"
+    },
+    {
+     "level": "h2",
+     "text": "Ile trwają i jak wyglądają studia podyplomowe z psychologii"
+    },
+    {
+     "level": "h2",
+     "text": "Studia podyplomowe z psychologii online"
+    },
+    {
+     "level": "h2",
+     "text": "Jak wybrać studia podyplomowe z psychologii",
+     "notes": "Checklista: program, kadra, tryb, egzamin, kwalifikacja PRK"
+    },
+    {
+     "level": "h2",
+     "text": "Psychologia w marketingu jako specjalizacja",
+     "notes": "Przejście do naszego kierunku"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Wprowadzenie do psychologii konsumenta” oraz „Motywacje konsumenckie”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Czy po studiach podyplomowych z psychologii można zostać psychologiem?",
+     "answer_hint": "Nie. Uprawnień psychologa nie dają studia podyplomowe."
+    },
+    {
+     "question": "Ile trwają studia podyplomowe z psychologii?"
+    },
+    {
+     "question": "Czy studia podyplomowe z psychologii można zrobić online?"
+    },
+    {
+     "question": "Kto może iść na studia podyplomowe z psychologii?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "psychologia studia podyplomowe",
+     "volume": 300
+    },
+    {
+     "keyword": "studia podyplomowe z psychologii",
+     "volume": 200
+    },
+    {
+     "keyword": "psychologia studia podyplomowe online"
+    },
+    {
+     "keyword": "ile trwa podyplomówka z psychologii"
+    }
+   ],
+   "key_points": [
+    "Przykład kierunku: nasze studia trwają 2 semestry (206 h, 76 ECTS), są całkowicie online z egzaminem stacjonarnym; wymóg: dyplom studiów I lub II stopnia",
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    },
+    {
+     "text": "Nie wymieniaj z nazwy ani nie oceniaj kierunków innych uczelni",
+     "kind": "rule"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "dla kogo są te studia",
+     "url": "https://psychologiamarketingu.edu.pl/dla-kogo/",
+     "status": "live"
+    },
+    {
+     "anchor": "najczęstsze pytania o studia",
+     "url": "https://psychologiamarketingu.edu.pl/faq/",
+     "status": "live"
+    },
+    {
+     "anchor": "psychologia marketingu",
+     "url": "https://psychologiamarketingu.edu.pl/blog/psychologia-marketingu-umysl-klienta/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Wprowadzenie do psychologii konsumenta",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Studia podyplomowe z psychologii: co dają?",
+    "description": "Czy po podyplomówce z psychologii zostaniesz psychologiem? Uczciwa odpowiedź, rodzaje studiów z psychologii stosowanej i jak wybrać kierunek."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu",
+    "Informacje o uprawnieniach zawodowych psychologa tylko ze źródeł prawnych z researchu"
+   ],
+   "cluster": "K0 Kariera i wybór studiów",
+   "role": "mofu",
+   "phase": "fala-1"
+  },
+  {
+   "title": "Dofinansowanie studiów podyplomowych: skąd wziąć pieniądze",
+   "target_keyword": "studia podyplomowe dofinansowanie",
+   "slug": "dofinansowanie-studiow-podyplomowych",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P0",
+   "search_intent": "transactional",
+   "angle": "Praktyczny przewodnik po źródłach finansowania, usuwający barierę ceny — każdy fakt prawny i finansowy ze źródła",
+   "format": "poradnik z tabelą i checklistą",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Skąd wziąć dofinansowanie na studia podyplomowe",
+     "notes": "Przegląd opcji w tabeli: źródło | kto może | jak złożyć wniosek"
+    },
+    {
+     "level": "h2",
+     "text": "Krajowy Fundusz Szkoleniowy (KFS)"
+    },
+    {
+     "level": "h2",
+     "text": "Baza Usług Rozwojowych (BUR)"
+    },
+    {
+     "level": "h2",
+     "text": "Dofinansowanie od pracodawcy i umowa lojalnościowa"
+    },
+    {
+     "level": "h2",
+     "text": "Urząd pracy: bony i pożyczki szkoleniowe"
+    },
+    {
+     "level": "h2",
+     "text": "Studia podyplomowe a podatki"
+    },
+    {
+     "level": "h2",
+     "text": "Jak przygotować wniosek o dofinansowanie",
+     "notes": "Checklista dokumentów"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Wprowadzenie do psychologii konsumenta”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Czy można dostać dofinansowanie na studia podyplomowe?"
+    },
+    {
+     "question": "Kto może skorzystać z KFS?"
+    },
+    {
+     "question": "Czy pracodawca może sfinansować studia podyplomowe?"
+    },
+    {
+     "question": "Czy studia podyplomowe można odliczyć od podatku?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "dofinansowanie studiów podyplomowych"
+    },
+    {
+     "keyword": "dofinansowanie studiów podyplomowych z KFS"
+    },
+    {
+     "keyword": "BUR studia podyplomowe"
+    },
+    {
+     "keyword": "ulga na studia podyplomowe"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    },
+    {
+     "text": "Nie podawaj kwot, limitów ani terminów naborów KFS/BUR, których nie ma w źródłach z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie obiecuj, że nasz kierunek jest w BUR albo kwalifikuje się do konkretnego dofinansowania",
+     "kind": "rule",
+     "reason": "niepotwierdzone"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "zasady rekrutacji",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    },
+    {
+     "anchor": "najczęstsze pytania o studia",
+     "url": "https://psychologiamarketingu.edu.pl/faq/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Wprowadzenie do psychologii konsumenta",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Dofinansowanie studiów podyplomowych: opcje",
+    "description": "Jak sfinansować studia podyplomowe: KFS, Baza Usług Rozwojowych, pracodawca, urząd pracy i rozliczenie w podatkach. Kto może skorzystać."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu",
+    "Każda informacja prawna, podatkowa i finansowa ze wskazaniem źródła (ustawa, urząd, oficjalna strona programu)",
+    "Zastrzeżenie, że zasady mogą się zmieniać i trzeba je sprawdzić w urzędzie"
+   ],
+   "cluster": "K0 Kariera i wybór studiów",
+   "role": "bofu",
+   "phase": "fala-1"
+  },
+  {
+   "title": "Perswazja a manipulacja: czym się różnią",
+   "target_keyword": "perswazja a manipulacja",
+   "slug": "perswazja-a-manipulacja",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Granica etyczna wpływu w marketingu: jasne kryteria i tabela różnic",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Perswazja i manipulacja – definicje"
+    },
+    {
+     "level": "h2",
+     "text": "Najważniejsze różnice",
+     "notes": "Tabela: kryterium | perswazja | manipulacja (cel, jawność intencji, interes odbiorcy, wolność wyboru)"
+    },
+    {
+     "level": "h2",
+     "text": "Przykłady z reklamy i sprzedaży"
+    },
+    {
+     "level": "h2",
+     "text": "Techniki manipulacji, które warto rozpoznać"
+    },
+    {
+     "level": "h2",
+     "text": "Etyczna perswazja w marketingu"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Techniki wpływu społecznego” oraz „Perswazyjność reklamy”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Czym różni się perswazja od manipulacji?"
+    },
+    {
+     "question": "Czy perswazja jest manipulacją?"
+    },
+    {
+     "question": "Jak rozpoznać manipulację w reklamie?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "manipulacja a perswazja",
+     "volume": 150
+    },
+    {
+     "keyword": "czym się różni perswazja od manipulacji",
+     "volume": 30
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "perswazja",
+     "target_title": "Perswazja",
+     "status": "planned"
+    },
+    {
+     "anchor": "dark patterns",
+     "target_title": "Dark patterns",
+     "status": "planned"
+    },
+    {
+     "anchor": "zasady Cialdiniego",
+     "url": "https://psychologiamarketingu.edu.pl/blog/zasady-cialdiniego-marketing/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Techniki wpływu społecznego",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Perswazja a manipulacja: różnice i przykłady",
+    "description": "Gdzie kończy się perswazja, a zaczyna manipulacja? Kryteria rozróżnienia, tabela różnic i przykłady z reklamy."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K2 Perswazja",
+   "role": "spoke",
+   "phase": "fala-2"
+  },
+  {
+   "title": "Społeczny dowód słuszności: jak działa w marketingu",
+   "target_keyword": "społeczny dowód słuszności",
+   "slug": "spoleczny-dowod-slusznosci",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Jedna z reguł Cialdiniego w praktyce e-commerce i reklamy",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest społeczny dowód słuszności"
+    },
+    {
+     "level": "h2",
+     "text": "Skąd się bierze: badania nad konformizmem",
+     "notes": "Asch, Cialdini — tylko potwierdzone w researchu"
+    },
+    {
+     "level": "h2",
+     "text": "Rodzaje social proof w marketingu",
+     "notes": "Tabela: forma | przykład | kiedy działa"
+    },
+    {
+     "level": "h2",
+     "text": "Kiedy dowód społeczny nie działa lub szkodzi"
+    },
+    {
+     "level": "h2",
+     "text": "Fałszywe opinie i prawo",
+     "notes": "Tylko stan prawny ze źródeł"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Techniki wpływu społecznego”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest społeczny dowód słuszności?"
+    },
+    {
+     "question": "Jakie są przykłady social proof?"
+    },
+    {
+     "question": "Czy można kupować opinie?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "social proof"
+    },
+    {
+     "keyword": "reguła społecznego dowodu słuszności"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "zasady Cialdiniego",
+     "url": "https://psychologiamarketingu.edu.pl/blog/zasady-cialdiniego-marketing/",
+     "status": "live"
+    },
+    {
+     "anchor": "perswazja",
+     "target_title": "Perswazja",
+     "status": "planned"
+    },
+    {
+     "anchor": "reguła wzajemności",
+     "target_title": "Reguła wzajemności",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Techniki wpływu społecznego",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Społeczny dowód słuszności: przykłady",
+    "description": "Społeczny dowód słuszności (social proof) w marketingu: opinie, liczniki, UGC i oznaczenia „najczęściej wybierane”. Jak go stosować uczciwie."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu",
+    "Informacje o zakazie fałszywych opinii (dyrektywa Omnibus, UOKiK) tylko ze źródeł"
+   ],
+   "cluster": "K2 Perswazja",
+   "role": "spoke",
+   "phase": "fala-2"
+  },
+  {
+   "title": "Reguła wzajemności: przykłady w marketingu i sprzedaży",
+   "target_keyword": "reguła wzajemności",
+   "slug": "regula-wzajemnosci",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Reguła wzajemności jako fundament content marketingu i próbek produktowych",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Na czym polega reguła wzajemności"
+    },
+    {
+     "level": "h2",
+     "text": "Badania nad regułą wzajemności"
+    },
+    {
+     "level": "h2",
+     "text": "Reguła wzajemności w marketingu – przykłady",
+     "notes": "Próbki, darmowe narzędzia, lead magnety, treści eksperckie"
+    },
+    {
+     "level": "h2",
+     "text": "Technika drzwiami w twarz"
+    },
+    {
+     "level": "h2",
+     "text": "Jak nie przesadzić: granice etyczne"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Techniki wpływu społecznego”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Na czym polega reguła wzajemności?"
+    },
+    {
+     "question": "Jakie są przykłady reguły wzajemności?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "zasada wzajemności"
+    },
+    {
+     "keyword": "reguła wzajemności przykłady"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "zasady Cialdiniego",
+     "url": "https://psychologiamarketingu.edu.pl/blog/zasady-cialdiniego-marketing/",
+     "status": "live"
+    },
+    {
+     "anchor": "psychologia sprzedaży",
+     "target_title": "Psychologia sprzedaży",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Techniki wpływu społecznego",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Reguła wzajemności: przykłady w marketingu",
+    "description": "Reguła wzajemności Cialdiniego: dlaczego czujemy się zobowiązani i jak marki wykorzystują ją w próbkach, lead magnetach i content marketingu."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K2 Perswazja",
+   "role": "spoke",
+   "phase": "fala-2"
+  },
+  {
+   "title": "Nudge: teoria szturchnięcia i architektura wyboru",
+   "target_keyword": "nudge",
+   "slug": "nudge",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Architektura wyboru w praktyce marketingu, z rozróżnieniem nudge vs sludge",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest nudge"
+    },
+    {
+     "level": "h2",
+     "text": "Thaler i Sunstein: skąd pochodzi teoria"
+    },
+    {
+     "level": "h2",
+     "text": "Rodzaje nudge'ów",
+     "notes": "Tabela: technika | przykład (opcje domyślne, kolejność, normy społeczne, informacja zwrotna)"
+    },
+    {
+     "level": "h2",
+     "text": "Nudge marketing – przykłady z e-commerce"
+    },
+    {
+     "level": "h2",
+     "text": "Nudge w polityce publicznej, finansach i ekologii"
+    },
+    {
+     "level": "h2",
+     "text": "Sludge i krytyka nudge'a"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Badania zachowań konsumenckich” oraz „Zachowania nabywcze”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest nudge?"
+    },
+    {
+     "question": "Jakie są przykłady nudge'a?"
+    },
+    {
+     "question": "Czy nudge to manipulacja?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "nudge marketing"
+    },
+    {
+     "keyword": "teoria szturchnięcia"
+    },
+    {
+     "keyword": "architektura wyboru"
+    },
+    {
+     "keyword": "nudge przykłady"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "ekonomia behawioralna",
+     "target_title": "Ekonomia behawioralna",
+     "status": "planned"
+    },
+    {
+     "anchor": "dane behawioralne",
+     "url": "https://psychologiamarketingu.edu.pl/blog/marketing-behawioralny-analiza-zachowan/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Badania zachowań konsumenckich",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Nudge: teoria szturchnięcia i przykłady",
+    "description": "Czym jest nudge (teoria szturchnięcia Thalera i Sunsteina), jak działa architektura wyboru i jak stosują ją marketing, finanse i ekologia."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K4 Ekonomia behawioralna",
+   "role": "spoke",
+   "phase": "fala-2",
+   "entities_to_cover": [
+    {
+     "name": "Richard Thaler",
+     "importance": "must_mention"
+    },
+    {
+     "name": "Cass Sunstein",
+     "importance": "must_mention"
+    }
+   ]
+  },
+  {
+   "title": "Dysonans poznawczy: czym jest i jak wpływa na zakupy",
+   "target_keyword": "dysonans poznawczy",
+   "slug": "dysonans-poznawczy",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Od teorii Festingera do dysonansu pozakupowego i retencji klientów",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Dysonans poznawczy – definicja"
+    },
+    {
+     "level": "h2",
+     "text": "Teoria Festingera i klasyczne eksperymenty"
+    },
+    {
+     "level": "h2",
+     "text": "Przykłady dysonansu poznawczego w codziennym życiu"
+    },
+    {
+     "level": "h2",
+     "text": "Dysonans pozakupowy"
+    },
+    {
+     "level": "h2",
+     "text": "Jak marki zmniejszają dysonans po zakupie",
+     "notes": "Komunikacja po zakupie, gwarancje, zwroty, onboarding"
+    },
+    {
+     "level": "h2",
+     "text": "Jak radzić sobie z dysonansem poznawczym"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Zachowania nabywcze” oraz „Wprowadzenie do psychologii konsumenta”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Na czym polega dysonans poznawczy?"
+    },
+    {
+     "question": "Jakie są przykłady dysonansu poznawczego?"
+    },
+    {
+     "question": "Co to jest dysonans pozakupowy?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "dysonans pozakupowy"
+    },
+    {
+     "keyword": "dysonans poznawczy przykłady"
+    },
+    {
+     "keyword": "teoria dysonansu poznawczego"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "customer experience",
+     "url": "https://psychologiamarketingu.edu.pl/blog/customer-experience-lojalnosc/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Zachowania nabywcze",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Dysonans poznawczy: co to jest? Przykłady",
+    "description": "Dysonans poznawczy według Festingera: definicja, przykłady z życia i zakupów, dysonans pozakupowy oraz sposoby jego redukowania przez marki."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "spoke",
+   "phase": "fala-2",
+   "entities_to_cover": [
+    {
+     "name": "Leon Festinger",
+     "importance": "must_mention"
+    }
+   ]
+  },
+  {
+   "title": "Efekt aureoli (efekt halo): jak pierwsze wrażenie wpływa na ocenę marki",
+   "target_keyword": "efekt aureoli",
+   "slug": "efekt-aureoli",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Efekt halo w psychologii, nie zjawisko optyczne — w brandingu, opakowaniach i influencer marketingu",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest efekt aureoli"
+    },
+    {
+     "level": "h2",
+     "text": "Badania Thorndike'a i nowsze dowody"
+    },
+    {
+     "level": "h2",
+     "text": "Efekt halo w marketingu – przykłady",
+     "notes": "Marka, opakowanie, cena, influencerzy"
+    },
+    {
+     "level": "h2",
+     "text": "Odwrotny efekt aureoli (efekt diabła)"
+    },
+    {
+     "level": "h2",
+     "text": "Jak ograniczać efekt halo w ocenach i rekrutacji"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Emocjonalny branding” oraz „Zachowania nabywcze”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest efekt aureoli?"
+    },
+    {
+     "question": "Czy efekt halo i efekt aureoli to to samo?"
+    },
+    {
+     "question": "Jakie są przykłady efektu halo?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "efekt halo"
+    },
+    {
+     "keyword": "efekt aureoli przykłady"
+    },
+    {
+     "keyword": "efekt halo w marketingu"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    },
+    {
+     "text": "Nie opisuj halo jako zjawiska optycznego/atmosferycznego",
+     "kind": "rule"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "archetypy marki",
+     "target_title": "Archetypy marki",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Emocjonalny branding",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Efekt aureoli (halo): co to jest? Przykłady",
+    "description": "Efekt aureoli, nazywany też efektem halo: jak jedna cecha kształtuje ocenę całości i jak działa w brandingu, opakowaniach i współpracy z influencerami."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "spoke",
+   "phase": "fala-2"
+  },
+  {
+   "title": "Efekt zakotwiczenia: jak pierwsza liczba zmienia decyzje",
+   "target_keyword": "efekt zakotwiczenia",
+   "slug": "efekt-zakotwiczenia",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Zakotwiczenie w cenach, ofertach i negocjacjach",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest efekt zakotwiczenia"
+    },
+    {
+     "level": "h2",
+     "text": "Eksperymenty Tversky'ego i Kahnemana"
+    },
+    {
+     "level": "h2",
+     "text": "Zakotwiczenie cenowe w e-commerce",
+     "notes": "Przekreślona cena, cena referencyjna, pakiety"
+    },
+    {
+     "level": "h2",
+     "text": "Zakotwiczenie w negocjacjach"
+    },
+    {
+     "level": "h2",
+     "text": "Jak bronić się przed kotwicą"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Zachowania nabywcze” oraz „Psychologia sprzedaży, negocjacji i mediacji z klientem”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Na czym polega efekt zakotwiczenia?"
+    },
+    {
+     "question": "Jakie są przykłady efektu zakotwiczenia?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "heurystyka zakotwiczenia"
+    },
+    {
+     "keyword": "kotwica cenowa"
+    },
+    {
+     "keyword": "efekt zakotwiczenia przykłady"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "heurystyki",
+     "target_title": "Heurystyki",
+     "status": "planned"
+    },
+    {
+     "anchor": "psychologia cen",
+     "target_title": "Psychologia cen",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Zachowania nabywcze",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Efekt zakotwiczenia: definicja i przykłady",
+    "description": "Efekt zakotwiczenia: dlaczego pierwsza liczba zmienia ocenę ceny. Przekreślone ceny, cenniki, negocjacje i badania Tversky'ego i Kahnemana."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu",
+    "Prezentując przekreślone ceny, wspomnij o obowiązku podawania najniższej ceny z 30 dni (tylko jeśli potwierdzone w researchu)"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "spoke",
+   "phase": "fala-2"
+  },
+  {
+   "title": "Archetypy marki: 12 archetypów z przykładami",
+   "target_keyword": "archetypy marki",
+   "slug": "archetypy-marki",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Psychologiczne podstawy archetypów (Jung) w praktyce emocjonalnego brandingu",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym są archetypy marki"
+    },
+    {
+     "level": "h2",
+     "text": "Skąd się wzięły: Jung i Mark & Pearson"
+    },
+    {
+     "level": "h2",
+     "text": "12 archetypów marki",
+     "notes": "Tabela: archetyp | potrzeba klienta | ton komunikacji | przykład marki; potem krótkie H3 nie są potrzebne"
+    },
+    {
+     "level": "h2",
+     "text": "Jak wybrać archetyp dla marki"
+    },
+    {
+     "level": "h2",
+     "text": "Archetyp w komunikacji: język, wizual, storytelling"
+    },
+    {
+     "level": "h2",
+     "text": "Ograniczenia modelu archetypów"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Emocjonalny branding” oraz „Storytelling”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Ile jest archetypów marki?"
+    },
+    {
+     "question": "Jak określić archetyp marki?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "archetypy marki przykłady"
+    },
+    {
+     "keyword": "12 archetypów marki"
+    },
+    {
+     "keyword": "archetypy Junga w marketingu"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "storytelling",
+     "url": "https://psychologiamarketingu.edu.pl/blog/storytelling-marketingu-relacje-klientami/",
+     "status": "live"
+    },
+    {
+     "anchor": "efekt aureoli",
+     "target_title": "Efekt aureoli",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Emocjonalny branding",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Archetypy marki: 12 archetypów i przykłady",
+    "description": "12 archetypów marki według Junga i Mark & Pearson: opis każdego, przykłady marek i jak wybrać archetyp dla swojej firmy."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K6 Marka",
+   "role": "spoke",
+   "phase": "fala-2"
+  },
+  {
+   "title": "Badania marketingowe: rodzaje, metody i przykłady",
+   "target_keyword": "badania marketingowe",
+   "slug": "badania-marketingowe",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "informational",
+   "angle": "Przegląd metod dla praktyka, z mostem do badań jakościowych, UX i neuromarketingu",
+   "format": "poradnik",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym są badania marketingowe"
+    },
+    {
+     "level": "h2",
+     "text": "Rodzaje badań marketingowych",
+     "notes": "Tabela: rodzaj | pytanie badawcze | metoda | przykład"
+    },
+    {
+     "level": "h2",
+     "text": "Badania ilościowe"
+    },
+    {
+     "level": "h2",
+     "text": "Badania jakościowe"
+    },
+    {
+     "level": "h2",
+     "text": "Badania behawioralne i neuromarketingowe"
+    },
+    {
+     "level": "h2",
+     "text": "Jak zaplanować badanie marketingowe krok po kroku"
+    },
+    {
+     "level": "h2",
+     "text": "Najczęstsze błędy w badaniach"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Badania zachowań konsumenckich” oraz „Nowoczesne trendy w pozyskiwaniu wiedzy o konsumentach”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Jakie są rodzaje badań marketingowych?"
+    },
+    {
+     "question": "Czym różnią się badania ilościowe od jakościowych?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "rodzaje badań marketingowych"
+    },
+    {
+     "keyword": "metody badań marketingowych"
+    },
+    {
+     "keyword": "badania marketingowe przykłady"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "neuromarketing",
+     "url": "https://psychologiamarketingu.edu.pl/blog/neuromarketing-badania-mozgu-reklama/",
+     "status": "live"
+    },
+    {
+     "anchor": "badania UX",
+     "url": "https://psychologiamarketingu.edu.pl/blog/badania-ux-potrzeby-uzytkownikow/",
+     "status": "live"
+    },
+    {
+     "anchor": "badania jakościowe",
+     "target_title": "Badania jakościowe",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Badania zachowań konsumenckich",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Badania marketingowe: rodzaje i metody",
+    "description": "Przegląd badań marketingowych: ilościowe i jakościowe, desk research, eksperymenty, eyetracking. Jak zaplanować badanie krok po kroku."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K5 Badania",
+   "role": "spoke",
+   "phase": "fala-2"
+  },
+  {
+   "title": "Studia z marketingu: jak wybrać licencjat, magisterkę lub podyplomowe",
+   "target_keyword": "marketing studia",
+   "slug": "marketing-studia-jak-wybrac",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P1",
+   "search_intent": "commercial investigation",
+   "angle": "Przewodnik po ścieżkach edukacji marketingowej dla osób przed wyborem",
+   "format": "przewodnik z porównaniem",
+   "word_count_min": 1500,
+   "word_count_max": 2200,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Studia z marketingu: jakie są ścieżki",
+     "notes": "Tabela: ścieżka | dla kogo | czas | efekt"
+    },
+    {
+     "level": "h2",
+     "text": "Studia I i II stopnia z marketingu"
+    },
+    {
+     "level": "h2",
+     "text": "Studia podyplomowe z marketingu"
+    },
+    {
+     "level": "h2",
+     "text": "Kursy i certyfikaty: kiedy wystarczą"
+    },
+    {
+     "level": "h2",
+     "text": "Specjalizacje w marketingu",
+     "notes": "W tym psychologia marketingu i zachowania konsumenckie"
+    },
+    {
+     "level": "h2",
+     "text": "Jak wybrać studia z marketingu – checklista"
+    },
+    {
+     "level": "h2",
+     "text": "Praca po studiach z marketingu"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Komunikacja marketingowa” oraz „Wprowadzenie do psychologii konsumenta”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Jakie studia wybrać, żeby pracować w marketingu?"
+    },
+    {
+     "question": "Czy warto iść na studia podyplomowe z marketingu?"
+    },
+    {
+     "question": "Ile trwają studia podyplomowe z marketingu?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "studia marketing",
+     "volume": 600
+    },
+    {
+     "keyword": "studia podyplomowe marketing",
+     "volume": 150
+    },
+    {
+     "keyword": "marketing studia podyplomowe",
+     "volume": 200
+    },
+    {
+     "keyword": "marketing studia wrocław",
+     "volume": 100
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    },
+    {
+     "text": "Nie wymieniaj z nazwy ani nie oceniaj kierunków innych uczelni",
+     "kind": "rule"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "dla kogo są te studia",
+     "url": "https://psychologiamarketingu.edu.pl/dla-kogo/",
+     "status": "live"
+    },
+    {
+     "anchor": "studia podyplomowe z psychologii",
+     "target_title": "Studia podyplomowe z psychologii",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Komunikacja marketingowa",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Studia z marketingu: jak wybrać kierunek?",
+    "description": "Licencjat, magisterka, studia podyplomowe czy kurs? Jak wybrać studia z marketingu, na co zwrócić uwagę i gdzie pasuje specjalizacja psychologiczna."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K0 Kariera i wybór studiów",
+   "role": "mofu",
+   "phase": "fala-2"
+  },
+  {
+   "title": "Efekt potwierdzenia: dlaczego szukamy tylko tego, co już myślimy",
+   "target_keyword": "efekt potwierdzenia",
+   "slug": "efekt-potwierdzenia",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Błąd konfirmacji w zachowaniach konsumentów i w pracy marketera-badacza",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest efekt potwierdzenia"
+    },
+    {
+     "level": "h2",
+     "text": "Przykłady z życia i zakupów"
+    },
+    {
+     "level": "h2",
+     "text": "Efekt potwierdzenia w badaniach marketingowych"
+    },
+    {
+     "level": "h2",
+     "text": "Jak ograniczać błąd konfirmacji"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Badania zachowań konsumenckich”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Czy efekt potwierdzenia i błąd konfirmacji to to samo?"
+    },
+    {
+     "question": "Jak uniknąć efektu potwierdzenia?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "błąd konfirmacji"
+    },
+    {
+     "keyword": "efekt potwierdzenia przykłady"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Badania zachowań konsumenckich",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Efekt potwierdzenia (błąd konfirmacji)",
+    "description": "Efekt potwierdzenia, czyli błąd konfirmacji: jak działa, przykłady z recenzji i badań marketingowych oraz jak go ograniczać."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Awersja do straty, efekt posiadania i efekt ramowania",
+   "target_keyword": "awersja do straty",
+   "slug": "awersja-do-straty",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Trzy efekty z teorii perspektywy w jednym tekście, z przykładami ofert",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Teoria perspektywy w skrócie"
+    },
+    {
+     "level": "h2",
+     "text": "Awersja do straty"
+    },
+    {
+     "level": "h2",
+     "text": "Efekt posiadania"
+    },
+    {
+     "level": "h2",
+     "text": "Efekt ramowania"
+    },
+    {
+     "level": "h2",
+     "text": "Jak marketing wykorzystuje te efekty"
+    },
+    {
+     "level": "h2",
+     "text": "Granice etyczne"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Zachowania nabywcze”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Na czym polega awersja do straty?"
+    },
+    {
+     "question": "Co to jest efekt ramowania?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "efekt posiadania",
+     "volume": 80
+    },
+    {
+     "keyword": "efekt ramowania",
+     "volume": 70
+    },
+    {
+     "keyword": "teoria perspektywy"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "ekonomia behawioralna",
+     "target_title": "Ekonomia behawioralna",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Zachowania nabywcze",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Awersja do straty i efekt ramowania",
+    "description": "Awersja do straty, efekt posiadania i efekt ramowania z teorii perspektywy Kahnemana i Tversky'ego. Przykłady w ofertach i komunikacji."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Paradoks wyboru i efekt wabika: jak projektować ofertę",
+   "target_keyword": "paradoks wyboru",
+   "slug": "paradoks-wyboru",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Architektura oferty i cenników",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Paradoks wyboru – na czym polega"
+    },
+    {
+     "level": "h2",
+     "text": "Badania nad nadmiarem wyboru i ich replikacje"
+    },
+    {
+     "level": "h2",
+     "text": "Efekt wabika"
+    },
+    {
+     "level": "h2",
+     "text": "Jak projektować ofertę i cennik"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Zachowania nabywcze”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Czy więcej opcji zawsze sprzedaje lepiej?"
+    },
+    {
+     "question": "Co to jest efekt wabika?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "efekt wabika",
+     "volume": 50
+    },
+    {
+     "keyword": "efekt przynęty"
+    }
+   ],
+   "key_points": [
+    "Uczciwie odnotuj, że efekt nadmiaru wyboru ma mieszane wyniki replikacji (jeśli potwierdza to research)",
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "psychologia cen",
+     "target_title": "Psychologia cen",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Zachowania nabywcze",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Paradoks wyboru i efekt wabika",
+    "description": "Dlaczego zbyt duży wybór zniechęca do zakupu, jak działa efekt wabika i jak ułożyć cennik z trzema pakietami."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "FOMO w marketingu: jak działa strach przed pominięciem",
+   "target_keyword": "fomo",
+   "slug": "fomo-w-marketingu",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "FOMO jako mechanizm marketingowy z wyraźną granicą etyczną",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Co to jest FOMO"
+    },
+    {
+     "level": "h2",
+     "text": "Psychologiczne źródła FOMO"
+    },
+    {
+     "level": "h2",
+     "text": "FOMO w marketingu i e-commerce"
+    },
+    {
+     "level": "h2",
+     "text": "FOMO a reguła niedostępności"
+    },
+    {
+     "level": "h2",
+     "text": "Kiedy FOMO staje się manipulacją"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Motywacje konsumenckie” oraz „Nowe media”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co oznacza FOMO?"
+    },
+    {
+     "question": "Jak marki wykorzystują FOMO?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "fomo co to"
+    },
+    {
+     "keyword": "fomo marketing"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "reguła niedostępności",
+     "target_title": "Reguła niedostępności",
+     "status": "planned"
+    },
+    {
+     "anchor": "dark patterns",
+     "target_title": "Dark patterns",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Motywacje konsumenckie",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "FOMO w marketingu: co to jest?",
+    "description": "FOMO, czyli strach przed pominięciem: skąd się bierze, jak wykorzystują go e-commerce i media społecznościowe oraz gdzie zaczyna się manipulacja."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "System 1 i System 2: jak myślimy według Kahnemana",
+   "target_keyword": "system 1 i system 2",
+   "slug": "kahneman-system-1-system-2",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Teoretyczny fundament klastra błędów poznawczych",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Dwa systemy myślenia"
+    },
+    {
+     "level": "h2",
+     "text": "System 1: szybki i automatyczny"
+    },
+    {
+     "level": "h2",
+     "text": "System 2: wolny i analityczny"
+    },
+    {
+     "level": "h2",
+     "text": "Skąd biorą się błędy poznawcze"
+    },
+    {
+     "level": "h2",
+     "text": "Co to oznacza dla marketingu"
+    },
+    {
+     "level": "h2",
+     "text": "„Pułapki myślenia” – o książce"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Wprowadzenie do psychologii konsumenta”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Czym różni się System 1 od Systemu 2?"
+    },
+    {
+     "question": "O czym jest książka „Pułapki myślenia”?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "kahneman pułapki myślenia",
+     "volume": 350
+    },
+    {
+     "keyword": "myślenie szybkie i wolne"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lista błędów poznawczych",
+     "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+     "status": "live"
+    },
+    {
+     "anchor": "heurystyki",
+     "target_title": "Heurystyki",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Wprowadzenie do psychologii konsumenta",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "System 1 i System 2 Kahnemana",
+    "description": "Dwa systemy myślenia z „Pułapek myślenia” Daniela Kahnemana: jak działają, skąd biorą się błędy i co to oznacza dla marketingu."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K1 Błędy poznawcze",
+   "role": "spoke",
+   "phase": "fala-3",
+   "entities_to_cover": [
+    {
+     "name": "Daniel Kahneman",
+     "importance": "must_mention"
+    }
+   ]
+  },
+  {
+   "title": "Reguła niedostępności: dlaczego chcemy tego, czego brakuje",
+   "target_keyword": "reguła niedostępności",
+   "slug": "regula-niedostepnosci",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Niedostępność jako główny temat, autorytet i zaangażowanie jako sekcje",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Na czym polega reguła niedostępności"
+    },
+    {
+     "level": "h2",
+     "text": "Przykłady w marketingu"
+    },
+    {
+     "level": "h2",
+     "text": "Reguła autorytetu"
+    },
+    {
+     "level": "h2",
+     "text": "Reguła zaangażowania i konsekwencji"
+    },
+    {
+     "level": "h2",
+     "text": "Fałszywa niedostępność a prawo konsumenckie"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Techniki wpływu społecznego”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest reguła niedostępności?"
+    },
+    {
+     "question": "Jakie są przykłady reguły niedostępności?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "reguła autorytetu",
+     "volume": 80
+    },
+    {
+     "keyword": "reguła zaangażowania i konsekwencji",
+     "volume": 80
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "zasady Cialdiniego",
+     "url": "https://psychologiamarketingu.edu.pl/blog/zasady-cialdiniego-marketing/",
+     "status": "live"
+    },
+    {
+     "anchor": "FOMO",
+     "target_title": "FOMO w marketingu",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Techniki wpływu społecznego",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Reguła niedostępności: przykłady",
+    "description": "Reguła niedostępności Cialdiniego: ograniczona liczba, ograniczony czas, wyłączność. Przykłady i granice etyczne, plus reguły autorytetu i konsekwencji."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K2 Perswazja",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Dark patterns: manipulacyjne wzorce w projektowaniu",
+   "target_keyword": "dark patterns",
+   "slug": "dark-patterns",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Most między perswazją, UX i etyką — z rzetelnym stanem prawnym",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym są dark patterns"
+    },
+    {
+     "level": "h2",
+     "text": "Rodzaje dark patterns (tabela z przykładami)"
+    },
+    {
+     "level": "h2",
+     "text": "Dlaczego działają: psychologia za wzorcami"
+    },
+    {
+     "level": "h2",
+     "text": "Dark patterns a prawo (DSA, UOKiK)"
+    },
+    {
+     "level": "h2",
+     "text": "Jak projektować bez dark patterns"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Projektowanie doświadczeń konsumentów”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to są dark patterns?"
+    },
+    {
+     "question": "Czy dark patterns są legalne?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "manipulacja w reklamie",
+     "volume": 50
+    },
+    {
+     "keyword": "zwodnicze interfejsy"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "perswazja a manipulacja",
+     "target_title": "Perswazja a manipulacja",
+     "status": "planned"
+    },
+    {
+     "anchor": "badania UX",
+     "url": "https://psychologiamarketingu.edu.pl/blog/badania-ux-potrzeby-uzytkownikow/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Projektowanie doświadczeń konsumentów",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Dark patterns: przykłady i regulacje",
+    "description": "Dark patterns, czyli zwodnicze interfejsy: rodzaje, przykłady ze stron i aplikacji oraz co mówią o nich przepisy UE i UOKiK."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu",
+    "Stan prawny (DSA, dyrektywa o nieuczciwych praktykach, decyzje UOKiK) tylko ze źródeł z researchu"
+   ],
+   "cluster": "K2 Perswazja",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Psychologia cen: jak klienci postrzegają ceny",
+   "target_keyword": "psychologia cen",
+   "slug": "psychologia-cen",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Zestawienie mechanizmów cenowych dla e-commerce",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest psychologia cen"
+    },
+    {
+     "level": "h2",
+     "text": "Ceny psychologiczne i końcówka 99"
+    },
+    {
+     "level": "h2",
+     "text": "Zakotwiczenie i ceny referencyjne"
+    },
+    {
+     "level": "h2",
+     "text": "Efekt wabika w cennikach"
+    },
+    {
+     "level": "h2",
+     "text": "Ramowanie ceny"
+    },
+    {
+     "level": "h2",
+     "text": "Jak testować ceny"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Zachowania nabywcze” oraz „Promocje konsumenckie”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest cena psychologiczna?"
+    },
+    {
+     "question": "Dlaczego ceny kończą się na 99?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "ceny psychologiczne"
+    },
+    {
+     "keyword": "cena psychologiczna"
+    },
+    {
+     "keyword": "efekt 9,99"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "efekt zakotwiczenia",
+     "target_title": "Efekt zakotwiczenia",
+     "status": "planned"
+    },
+    {
+     "anchor": "paradoks wyboru",
+     "target_title": "Paradoks wyboru",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Zachowania nabywcze",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Psychologia cen: ceny psychologiczne",
+    "description": "Ceny psychologiczne, końcówka 99, zakotwiczenie, wabik i ramowanie: jak klienci postrzegają ceny i jak ustalać je w e-commerce."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K3 Psychologia konsumenta",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Psychologia kolorów w marketingu: fakty i mity",
+   "target_keyword": "psychologia kolorów",
+   "slug": "psychologia-kolorow-w-marketingu",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Rzetelność jako przewaga: oddzielamy badania od popularnych mitów",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czy kolory wpływają na decyzje?"
+    },
+    {
+     "level": "h2",
+     "text": "Co mówią badania"
+    },
+    {
+     "level": "h2",
+     "text": "Najczęstsze mity o znaczeniu kolorów"
+    },
+    {
+     "level": "h2",
+     "text": "Kolor w brandingu i rozpoznawalność"
+    },
+    {
+     "level": "h2",
+     "text": "Kontekst kulturowy"
+    },
+    {
+     "level": "h2",
+     "text": "Jak testować kolory"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Emocjonalny branding”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Jaki kolor sprzedaje najlepiej?"
+    },
+    {
+     "question": "Co oznaczają kolory w marketingu?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "psychologia kolorów w marketingu",
+     "volume": 40
+    },
+    {
+     "keyword": "znaczenie kolorów w marketingu"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    },
+    {
+     "text": "Nie podawaj „znaczeń” kolorów jako naukowo pewnych bez źródła",
+     "kind": "rule"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "neuromarketing",
+     "url": "https://psychologiamarketingu.edu.pl/blog/neuromarketing-badania-mozgu-reklama/",
+     "status": "live"
+    },
+    {
+     "anchor": "archetypy marki",
+     "target_title": "Archetypy marki",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Emocjonalny branding",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Psychologia kolorów w marketingu",
+    "description": "Co naprawdę wiadomo o wpływie kolorów na decyzje zakupowe? Badania, kontekst kulturowy i mity, które powtarza wiele poradników."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K5 Badania",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Marketing sensoryczny: zapach, dźwięk i dotyk w sprzedaży",
+   "target_keyword": "marketing sensoryczny",
+   "slug": "marketing-sensoryczny",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Zmysły w doświadczeniu klienta, oparte na badaniach",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest marketing sensoryczny"
+    },
+    {
+     "level": "h2",
+     "text": "Marketing zapachowy"
+    },
+    {
+     "level": "h2",
+     "text": "Dźwięk i muzyka w sklepie"
+    },
+    {
+     "level": "h2",
+     "text": "Dotyk i opakowanie"
+    },
+    {
+     "level": "h2",
+     "text": "Smak"
+    },
+    {
+     "level": "h2",
+     "text": "Jak zaplanować doświadczenie sensoryczne"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Projektowanie doświadczeń konsumentów”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest marketing sensoryczny?"
+    },
+    {
+     "question": "Jakie są przykłady marketingu sensorycznego?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "marketing zmysłów"
+    },
+    {
+     "keyword": "marketing zapachowy"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "customer experience",
+     "url": "https://psychologiamarketingu.edu.pl/blog/customer-experience-lojalnosc/",
+     "status": "live"
+    },
+    {
+     "anchor": "neuromarketing",
+     "url": "https://psychologiamarketingu.edu.pl/blog/neuromarketing-badania-mozgu-reklama/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Projektowanie doświadczeń konsumentów",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Marketing sensoryczny: przykłady",
+    "description": "Marketing sensoryczny angażuje zmysły klienta: zapach, dźwięk, dotyk i smak. Badania, przykłady ze sklepów i jak go zaplanować."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K5 Badania",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Badania jakościowe: wywiady pogłębione i grupy fokusowe",
+   "target_keyword": "badania jakościowe",
+   "slug": "badania-jakosciowe",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Metodyka badań jakościowych dla marketera",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym są badania jakościowe"
+    },
+    {
+     "level": "h2",
+     "text": "Wywiad pogłębiony (IDI)"
+    },
+    {
+     "level": "h2",
+     "text": "Grupa fokusowa (FGI)"
+    },
+    {
+     "level": "h2",
+     "text": "Etnografia i obserwacja"
+    },
+    {
+     "level": "h2",
+     "text": "Jak przygotować scenariusz"
+    },
+    {
+     "level": "h2",
+     "text": "Analiza wyników"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Badania zachowań konsumenckich”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Czym różnią się badania jakościowe od ilościowych?"
+    },
+    {
+     "question": "Ile osób potrzeba do badania jakościowego?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "wywiad pogłębiony",
+     "volume": 200
+    },
+    {
+     "keyword": "IDI"
+    },
+    {
+     "keyword": "FGI"
+    },
+    {
+     "keyword": "grupa fokusowa"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "badania marketingowe",
+     "target_title": "Badania marketingowe",
+     "status": "planned"
+    },
+    {
+     "anchor": "badania UX",
+     "url": "https://psychologiamarketingu.edu.pl/blog/badania-ux-potrzeby-uzytkownikow/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Badania zachowań konsumenckich",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Badania jakościowe: IDI i FGI w praktyce",
+    "description": "Badania jakościowe w marketingu: wywiad pogłębiony (IDI), grupa fokusowa (FGI), etnografia. Kiedy ich używać i jak je przeprowadzić."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K5 Badania",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Heurystyki Nielsena: 10 zasad użyteczności z przykładami",
+   "target_keyword": "heurystyki nielsena",
+   "slug": "heurystyki-nielsena",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Spoke UX, który zasila też klaster heurystyk (inne znaczenie słowa — wyjaśnić)",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym są heurystyki Nielsena"
+    },
+    {
+     "level": "h2",
+     "text": "10 heurystyk z przykładami (tabela)"
+    },
+    {
+     "level": "h2",
+     "text": "Analiza heurystyczna krok po kroku"
+    },
+    {
+     "level": "h2",
+     "text": "Heurystyki Nielsena a heurystyki poznawcze"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Projektowanie doświadczeń konsumentów”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Ile jest heurystyk Nielsena?"
+    },
+    {
+     "question": "Jak przeprowadzić analizę heurystyczną?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "heurystyki użyteczności",
+     "volume": 30
+    },
+    {
+     "keyword": "10 heurystyk nielsena"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "badania UX",
+     "url": "https://psychologiamarketingu.edu.pl/blog/badania-ux-potrzeby-uzytkownikow/",
+     "status": "live"
+    },
+    {
+     "anchor": "heurystyki poznawcze",
+     "target_title": "Heurystyki",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Projektowanie doświadczeń konsumentów",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Heurystyki Nielsena: 10 zasad z przykładami",
+    "description": "10 heurystyk użyteczności Jakoba Nielsena z przykładami ze stron i sklepów internetowych oraz jak przeprowadzić analizę heurystyczną."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K5 Badania",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Segmentacja psychograficzna i persona marketingowa",
+   "target_keyword": "segmentacja psychograficzna",
+   "slug": "segmentacja-psychograficzna",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Psychologia osobowości i wartości w segmentacji rynku",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest segmentacja psychograficzna"
+    },
+    {
+     "level": "h2",
+     "text": "Psychografia a demografia"
+    },
+    {
+     "level": "h2",
+     "text": "Model VALS"
+    },
+    {
+     "level": "h2",
+     "text": "Big Five w marketingu"
+    },
+    {
+     "level": "h2",
+     "text": "Jak zbudować personę marketingową"
+    },
+    {
+     "level": "h2",
+     "text": "Etyka profilowania"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Motywacje konsumenckie” oraz „Zachowania nabywcze”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest segmentacja psychograficzna?"
+    },
+    {
+     "question": "Jak stworzyć personę marketingową?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "persona marketingowa",
+     "volume": 200
+    },
+    {
+     "keyword": "psychografia"
+    },
+    {
+     "keyword": "model VALS"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "psychologia konsumenta",
+     "url": "https://psychologiamarketingu.edu.pl/blog/psychologia-konsumenta-decyzje-zakupowe/",
+     "status": "live"
+    },
+    {
+     "anchor": "targetowanie behawioralne",
+     "target_title": "Targetowanie behawioralne",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Motywacje konsumenckie",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Segmentacja psychograficzna i persona",
+    "description": "Segmentacja psychograficzna: wartości, styl życia, osobowość. Modele VALS i Big Five w marketingu oraz jak zbudować personę na danych."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K3 Psychologia konsumenta",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Programy lojalnościowe: psychologia nagradzania klientów",
+   "target_keyword": "programy lojalnościowe",
+   "slug": "programy-lojalnosciowe",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Mechanizmy psychologiczne za lojalnością, nie katalog programów",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest program lojalnościowy"
+    },
+    {
+     "level": "h2",
+     "text": "Psychologia nagradzania"
+    },
+    {
+     "level": "h2",
+     "text": "Efekt postępu i gamifikacja"
+    },
+    {
+     "level": "h2",
+     "text": "Rodzaje programów lojalnościowych"
+    },
+    {
+     "level": "h2",
+     "text": "Najczęstsze błędy"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Promocje konsumenckie” oraz „Motywacje konsumenckie”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Jak działa program lojalnościowy?"
+    },
+    {
+     "question": "Czy programy lojalnościowe budują lojalność?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "lojalność klienta",
+     "volume": 60
+    },
+    {
+     "keyword": "program lojalnościowy"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "customer experience",
+     "url": "https://psychologiamarketingu.edu.pl/blog/customer-experience-lojalnosc/",
+     "status": "live"
+    },
+    {
+     "anchor": "psychologia konsumenta",
+     "url": "https://psychologiamarketingu.edu.pl/blog/psychologia-konsumenta-decyzje-zakupowe/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Promocje konsumenckie",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Programy lojalnościowe: jak działają?",
+    "description": "Psychologia programów lojalnościowych: nagrody, efekt postępu, gamifikacja i status. Rodzaje programów i błędy, które je osłabiają."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K3 Psychologia konsumenta",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Model AIDA: etapy, przykłady i jak go stosować",
+   "target_keyword": "model aida",
+   "slug": "model-aida",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Klasyczny model psychologii reklamy w praktyce copywritingu",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym jest model AIDA"
+    },
+    {
+     "level": "h2",
+     "text": "Etapy modelu AIDA"
+    },
+    {
+     "level": "h2",
+     "text": "AIDA w copywritingu i reklamie"
+    },
+    {
+     "level": "h2",
+     "text": "Rozwinięcia: AIDAS, AIDCA"
+    },
+    {
+     "level": "h2",
+     "text": "Ograniczenia modelu"
+    },
+    {
+     "level": "h2",
+     "text": "AIDA a lejek marketingowy"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Perswazyjność reklamy” oraz „Psychologia reklamy i mediów”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co oznacza skrót AIDA?"
+    },
+    {
+     "question": "Jak stosować model AIDA?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "aida marketing"
+    },
+    {
+     "keyword": "model aida przykłady"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "lejek marketingowy",
+     "url": "https://psychologiamarketingu.edu.pl/blog/lejek-marketingowy-swiadomosc-lojalnosc/",
+     "status": "live"
+    },
+    {
+     "anchor": "perswazja",
+     "target_title": "Perswazja",
+     "status": "planned"
+    },
+    {
+     "anchor": "przedmiot Perswazyjność reklamy",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Model AIDA: etapy i przykłady",
+    "description": "Model AIDA (uwaga, zainteresowanie, pożądanie, działanie) w reklamie i copywritingu: etapy, przykłady, rozwinięcia modelu i jego ograniczenia."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K6 Marka",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Piramida Maslowa w marketingu: potrzeby i motywacje klientów",
+   "target_keyword": "piramida maslowa",
+   "slug": "piramida-maslowa-w-marketingu",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Motywacje konsumenckie przez pryzmat Maslowa, z uczciwą krytyką modelu",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Piramida Maslowa – poziomy potrzeb"
+    },
+    {
+     "level": "h2",
+     "text": "Piramida Maslowa w marketingu – przykłady"
+    },
+    {
+     "level": "h2",
+     "text": "Krytyka modelu"
+    },
+    {
+     "level": "h2",
+     "text": "Inne teorie motywacji w marketingu"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Motywacje konsumenckie”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Jakie są poziomy piramidy Maslowa?"
+    },
+    {
+     "question": "Jak wykorzystać piramidę Maslowa w marketingu?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "hierarchia potrzeb maslowa"
+    },
+    {
+     "keyword": "piramida maslowa w marketingu"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "psychologia konsumenta",
+     "url": "https://psychologiamarketingu.edu.pl/blog/psychologia-konsumenta-decyzje-zakupowe/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Motywacje konsumenckie",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Piramida Maslowa w marketingu",
+    "description": "Hierarchia potrzeb Maslowa: pięć poziomów, przykłady w marketingu i reklamie oraz krytyka modelu we współczesnej psychologii."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K3 Psychologia konsumenta",
+   "role": "spoke",
+   "phase": "fala-3"
+  },
+  {
+   "title": "Testy A/B: jak sprawdzać hipotezy behawioralne",
+   "target_keyword": "testy a/b",
+   "slug": "testy-ab",
+   "content_type": "generic",
+   "language": "pl",
+   "priority": "P3",
+   "search_intent": "informational",
+   "angle": "Most między psychologią a eksperymentem: hipotezy z ekonomii behawioralnej",
+   "format": "poradnik",
+   "word_count_min": 1200,
+   "word_count_max": 1800,
+   "headings": [
+    {
+     "level": "h2",
+     "text": "Czym są testy A/B"
+    },
+    {
+     "level": "h2",
+     "text": "Hipoteza behawioralna"
+    },
+    {
+     "level": "h2",
+     "text": "Jak przeprowadzić test krok po kroku"
+    },
+    {
+     "level": "h2",
+     "text": "Wielkość próby i istotność statystyczna"
+    },
+    {
+     "level": "h2",
+     "text": "Najczęstsze błędy"
+    },
+    {
+     "level": "h2",
+     "text": "Jak uczymy tego na studiach podyplomowych PWr",
+     "notes": "Krótka sekcja (100–150 słów): temat jest częścią przedmiotu „Badania zachowań konsumenckich” oraz „Trendy konsumenckie”. Fakty o kierunku (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy (strategia firmy lub sklepu internetowego); limit 30 osób; kierowniczka studiów dr Mirosława Krzyścin; najbliższa edycja 2026/2027. Link do /program/ z nazwą przedmiotu w anchorze i do /rekrutacja/."
+    }
+   ],
+   "faq": [
+    {
+     "question": "Co to jest test A/B?"
+    },
+    {
+     "question": "Jak długo powinien trwać test A/B?"
+    }
+   ],
+   "secondary_keywords": [
+    {
+     "keyword": "test a/b"
+    },
+    {
+     "keyword": "testy ab"
+    }
+   ],
+   "key_points": [
+    "Pierwszy akapit (ok. 300 znaków) odpowiada wprost na pytanie z frazy głównej — samodzielna definicja pod AI Overview i featured snippet",
+    "Przykłady z marketingu, e-commerce i reklamy w Polsce, nie tylko anglosaskie"
+   ],
+   "must_avoid": [
+    {
+     "text": "Nie podawaj ceny studiów, terminów rekrutacji ani dat zjazdów",
+     "kind": "rule",
+     "reason": "brak w źródle prawdy, zmienne"
+    },
+    {
+     "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+     "kind": "rule"
+    },
+    {
+     "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+     "kind": "rule"
+    },
+    {
+     "text": "Psychologia w biznesie",
+     "kind": "term",
+     "reason": "nazwa innego kierunku PWr — nie wolno jej przypisywać naszym studiom"
+    },
+    {
+     "text": "praktycznymarketing",
+     "kind": "term",
+     "reason": "stara domena"
+    }
+   ],
+   "internal_links": [
+    {
+     "anchor": "nudge",
+     "target_title": "Nudge",
+     "status": "planned"
+    },
+    {
+     "anchor": "dane behawioralne",
+     "url": "https://psychologiamarketingu.edu.pl/blog/marketing-behawioralny-analiza-zachowan/",
+     "status": "live"
+    },
+    {
+     "anchor": "przedmiot Badania zachowań konsumenckich",
+     "url": "https://psychologiamarketingu.edu.pl/program/",
+     "status": "live",
+     "required": true
+    },
+    {
+     "anchor": "rekrutacja",
+     "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+     "status": "live"
+    }
+   ],
+   "meta": {
+    "title": "Testy A/B: jak je przeprowadzić?",
+    "description": "Testy A/B krok po kroku: hipoteza behawioralna, wielkość próby, istotność statystyczna, interpretacja i najczęstsze błędy."
+   },
+   "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+   "compliance": [
+    "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+    "Odwołania do badań i autorów (Kahneman, Cialdini, Thaler itp.) tylko w zakresie potwierdzonym w researchu"
+   ],
+   "cluster": "K4 Ekonomia behawioralna",
+   "role": "spoke",
+   "phase": "fala-3"
+  }
+ ]
+}
