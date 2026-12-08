@@ -1,10 +1,15 @@
 ---
+import { IRK_URL, EDITION, RECRUITMENT_END_LABEL } from "../../config/rekrutacja";
 // Single source of truth for FAQ — rendered both as HTML (<details>) and as FAQPage JSON-LD.
 // `a` holds display HTML; the schema uses a plain-text version derived from it.
 const faqs: { q: string; a: string }[] = [
     {
         q: "Jak mogę zapisać się na studia podyplomowe Psychologia komunikacji marketingowej?",
-        a: `Należy wejść na <a class="text-primary hover:underline font-medium" href="https://irk.usos.pwr.edu.pl/pl/offer/PDS_2025_2026/programme/PDS-PKMP-000P-NNPW2/?from=field:PKM" target="_blank" rel="noopener noreferrer">stronę rekrutacyjną IRK</a>, założyć tam konto, podając mail i hasło. Po wprowadzeniu danych kandydata na studia do systemu i wypełnieniu wymaganych kwestionariuszy podanie o przyjęcie na studia generuje się automatycznie. Należy je wydrukować, podpisać i wraz z odpisem dyplomu oraz dwoma zdjęciami wysłać pocztą na adres Dział Kształcenia Politechniki Wrocławskiej (adres w stopce kontaktowej strony).`,
+        a: `Należy wejść na <a class="text-primary hover:underline font-medium" href="${IRK_URL}" target="_blank" rel="noopener noreferrer">stronę rekrutacyjną IRK</a>, założyć tam konto, podając mail i hasło. Po wprowadzeniu danych kandydata na studia do systemu i wypełnieniu wymaganych kwestionariuszy podanie o przyjęcie na studia generuje się automatycznie. Należy je wydrukować, podpisać i wraz z odpisem dyplomu oraz dwoma zdjęciami wysłać pocztą na adres Dział Kształcenia Politechniki Wrocławskiej (adres w stopce kontaktowej strony).`,
+    },
+    {
+        q: `Do kiedy trwa rekrutacja na edycję ${EDITION}?`,
+        a: `Rekrutacja na edycję ${EDITION} (tura 1) trwa od 1 grudnia 2026 do ${RECRUITMENT_END_LABEL}. Zapisy prowadzone są w systemie IRK Politechniki Wrocławskiej. Limit przyjęć wynosi 30 osób, więc warto nie zwlekać z rejestracją.`,
     },
     {
         q: "Jakie dokumenty muszę złożyć?",

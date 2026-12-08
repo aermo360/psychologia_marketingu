@@ -1,4 +1,5 @@
 ---
+import { IRK_URL, RECRUITMENT_START, RECRUITMENT_END } from "../config/rekrutacja";
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
@@ -33,7 +34,9 @@ const courseSchema = {
 		"category": "Tuition",
 		"price": "7600",
 		"priceCurrency": "PLN",
-		"url": "https://irk.usos.pwr.edu.pl/pl/offer/PDS_2025_2026/programme/PDS-PKMP-000P-NNPW2/?from=field:PKM",
+		"url": IRK_URL,
+		"validFrom": RECRUITMENT_START,
+		"availabilityEnds": `${RECRUITMENT_END}T23:59:00+01:00`,
 		"availability": "https://schema.org/InStock",
 	},
 	"hasCourseInstance": {

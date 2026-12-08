@@ -1,4 +1,5 @@
 ---
+import { IRK_URL } from "../../config/rekrutacja";
 import { getCollection } from "astro:content";
 import { Image } from "astro:assets";
 
@@ -181,7 +182,7 @@ const lecturersJsonLd = lecturers.length > 0 ? {
                 </p>
                 <a
                     class="flex min-w-[180px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-8 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:scale-105 transition-all shadow-lg shadow-primary/20"
-                    href="https://irk.usos.pwr.edu.pl/pl/offer/PDS_2025_2026/programme/PDS-PKMP-000P-NNPW2/?from=field:PKM"
+                    href={IRK_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                 >

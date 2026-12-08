@@ -1,4 +1,5 @@
 ---
+import { IRK_URL, EDITION, RECRUITMENT_END_LABEL, isRecruitmentOpen } from "../../config/rekrutacja";
 import { Image } from "astro:assets";
 import heroImage from "../../assets/hero-psychologia.jpg";
 ---
@@ -22,18 +23,29 @@ import heroImage from "../../assets/hero-psychologia.jpg";
                     Marketing behawioralny w praktyce: decyzje oparte na wiedzy, nie na intuicji.
                 </h2>
                 <p class="text-[#896161] dark:text-[#b59a9a] text-base md:text-lg leading-relaxed">
-                    <strong class="font-semibold text-[#181111] dark:text-white">Studia podyplomowe z psychologii marketingu</strong>
+                    <strong class="font-semibold text-[#181111] dark:text-white">Studia podyplomowe z psychologii marketingu</strong>{" "}
                     na Politechnice Wrocławskiej, które łączą psychologię konsumenta, neuromarketing i analizę
                     danych. Naucz się projektować skuteczne kampanie w oparciu o realne mechanizmy zachowań klientów.
                 </p>
             </div>
-            <div class="flex flex-wrap gap-4 pt-4">
+            <div class="flex flex-col gap-3 pt-4">
+                {isRecruitmentOpen() && (
+                    <p class="inline-flex items-center gap-2 self-start rounded-full bg-primary/10 dark:bg-primary/20 text-primary px-4 py-1.5 text-sm font-bold">
+                        <span class="relative flex h-2.5 w-2.5" aria-hidden="true">
+                            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-60"></span>
+                            <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-primary"></span>
+                        </span>
+                        Rekrutacja {EDITION} otwarta · zapisy do {RECRUITMENT_END_LABEL}
+                    </p>
+                )}
+            <div class="flex flex-wrap gap-4">
                 <a
                     class="flex w-full sm:w-auto sm:min-w-[280px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 bg-primary text-white text-base font-bold transition-all hover:shadow-lg hover:-translate-y-1"
-                    href="https://irk.usos.pwr.edu.pl/pl/offer/PDS_2025_2026/programme/PDS-PKMP-000P-NNPW2/?from=field:PKM" target="_blank" rel="noopener noreferrer"
+                    href={IRK_URL} target="_blank" rel="noopener noreferrer"
                 >
                     Zapisz się na studia
                 </a>
+            </div>
             </div>
         </div>
         <div class="relative">

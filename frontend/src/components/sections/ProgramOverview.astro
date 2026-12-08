@@ -1,4 +1,5 @@
 ---
+import { IRK_URL } from "../../config/rekrutacja";
 // Pełny program studiów. Dane kursów (godziny + ECTS) — źródło prawdy: dokument oferty (Załącznik 4).
 const courses = [
     { name: "Warsztaty integracyjne", h: 4, ects: 1 },
@@ -36,7 +37,7 @@ const facts = [
     { icon: "laptop_mac", label: "Tryb", value: "Online" },
     { icon: "group", label: "Limit miejsc", value: "30 osób" },
 ];
-const irk = "https://irk.usos.pwr.edu.pl/pl/offer/PDS_2025_2026/programme/PDS-PKMP-000P-NNPW2/?from=field:PKM";
+const irk = IRK_URL;
 
 // Kompetencje w układzie fasetowym (pod „czego nauczysz się" — łatwe do wyciągnięcia przez wyszukiwarki/AI)
 const skills = [
@@ -67,6 +68,10 @@ const faqs = [
     {
         q: "Ile trwają i ile kosztują studia podyplomowe z psychologii marketingu na PWr?",
         a: "Studia trwają 2 semestry (206 godzin, 76 ECTS). Opłata wynosi 7600 zł i można ją wnieść w 2 ratach po 3800 zł.",
+    },
+    {
+        q: "Czy na studiach jest psychologia reklamy?",
+        a: "Tak. Program obejmuje przedmioty Psychologia reklamy i mediów (8 h, 3 ECTS) oraz Perswazyjność reklamy (10 h, 4 ECTS), a także Techniki wpływu społecznego, Storytelling i Emocjonalny branding.",
     },
     {
         q: "Dla kogo są te studia?",
@@ -123,6 +128,25 @@ const faqSchema = {
     </div>
 </section>
 
+<!-- Psychologia reklamy (fraza „psychologia reklamy studia”) -->
+<section class="max-w-[1280px] mx-auto px-6 lg:px-20 mb-12">
+    <div class="max-w-3xl">
+        <h2 class="text-2xl font-black tracking-tight text-[#181111] dark:text-white mb-3">Psychologia reklamy na studiach podyplomowych</h2>
+        <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
+            Psychologia reklamy to jeden z filarów programu. Uczymy jej w dwóch przedmiotach:
+            <strong class="text-[#181111] dark:text-white">Psychologia reklamy i mediów</strong> (8 h, 3 ECTS)
+            pokazuje, jak odbiorcy przetwarzają przekaz reklamowy i jak media kształtują postawy, a
+            <strong class="text-[#181111] dark:text-white">Perswazyjność reklamy</strong> (10 h, 4 ECTS) uczy,
+            które mechanizmy perswazji działają w komunikatach i jak projektować reklamę skuteczną i etyczną.
+        </p>
+        <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+            Uzupełniają je <em>Techniki wpływu społecznego</em>, <em>Storytelling</em> i <em>Emocjonalny branding</em>,
+            więc psychologię reklamy poznajesz od strony badań, przekazu i marki, a na koniec stosujesz ją
+            w projekcie końcowym.
+        </p>
+    </div>
+</section>
+
 <!-- Fakty -->
 <section class="max-w-[1280px] mx-auto px-6 lg:px-20 mb-12">
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 py-8 border-y border-[#e6dbdb] dark:border-[#3d2a2a]">
@@ -135,7 +159,7 @@ const faqSchema = {
         ))}
     </div>
     <p class="text-sm text-gray-500 dark:text-gray-400 mt-4 text-center">
-        Studia prowadzone całkowicie online; końcowy egzamin odbywa się stacjonarnie na Uczelni.
+        Studia prowadzone <a class="text-primary hover:underline font-medium" href="/studia-online/">całkowicie online</a>; końcowy egzamin odbywa się stacjonarnie na Uczelni.
         Kierownik studiów: <strong>dr Mirosława Krzyścin</strong>.
     </p>
 </section>

@@ -1,0 +1,36 @@
+---
+// Pasek nad nagłówkiem na każdej stronie, póki trwa rekrutacja.
+// Znika sam przy pierwszym buildzie po terminie (isRecruitmentOpen), a do tego czasu
+// skrypt ukrywa go w przeglądarce, gdyby strona nie została przebudowana na czas.
+import { EDITION, IRK_URL, RECRUITMENT_END, RECRUITMENT_END_LABEL, isRecruitmentOpen } from "../config/rekrutacja";
+const open = isRecruitmentOpen();
+---
+
+{open && (
+    <div id="recruitment-banner" class="bg-primary text-white" data-end={RECRUITMENT_END}>
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-20 py-2.5 flex flex-col sm:flex-row items-center justify-center gap-x-4 gap-y-1 text-sm text-center">
+            <p class="flex items-center gap-2">
+                <span class="material-symbols-outlined !text-[18px]" aria-hidden="true">calendar_today</span>
+                <span><strong class="font-bold">Rekrutacja na edycję {EDITION} wystartowała.</strong> Zapisy w IRK do {RECRUITMENT_END_LABEL}, limit 30 miejsc.</span>
+            </p>
+            <a
+                class="inline-flex items-center gap-1 font-bold underline underline-offset-4 decoration-white/60 hover:decoration-white"
+                href={IRK_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Zapisz się
+                <span class="material-symbols-outlined !text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+)}
+
+{open && (
+    <script is:inline>
+        (function () {
+            var b = document.getElementById("recruitment-banner");
+            if (b && new Date() > new Date(b.dataset.end + "T23:59:59+01:00")) b.remove();
+        })();
+    </script>
+)}
