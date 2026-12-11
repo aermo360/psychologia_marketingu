@@ -11,14 +11,27 @@ if (!STRAPI_URL || STRAPI_URL === "http://localhost:1337") {
 
 // Custom simple loader to bypass library issues
 const customStrapiLoader = (contentType: string, queryParams: string = "") => async () => {
-    const url = `${STRAPI_URL}/api/${contentType}?populate=*${queryParams}`;
-    console.log(`[CustomLoader] Fetching ${url}`);
+    // Strapi oddaje domyślnie 25 wpisów na stronę — pobieramy wszystkie strony (11.12.2026: 37 artykułów, 12 wypadało z builda).
+    const base = `${STRAPI_URL}/api/${contentType}?populate=*${queryParams}`;
+    console.log(`[CustomLoader] Fetching ${base}`);
     try {
-        const response = await fetch(url);
-        if (!response.ok) {
-            throw new Error(`Failed to fetch ${url}: ${response.status} ${response.statusText}`);
+        const all: any[] = [];
+        let page = 1;
+        let json: any = {};
+        while (true) {
+            const url = `${base}&pagination[page]=${page}&pagination[pageSize]=100`;
+            const response = await fetch(url);
+            if (!response.ok) {
+                throw new Error(`Failed to fetch ${url}: ${response.status} ${response.statusText}`);
+            }
+            json = await response.json();
+            if (!Array.isArray(json.data)) break;
+            all.push(...json.data);
+            const pageCount = json.meta?.pagination?.pageCount ?? 1;
+            if (page >= pageCount) break;
+            page++;
         }
-        const json = await response.json();
+        if (Array.isArray(json.data)) json = { ...json, data: all };
         // Strapi 5 returns { data: [...] } or { data: { ... } } for single types
         // The collection loader expects an array of items.
         // We map 'documentId' to 'id' for compatibility if needed, but Astro handles ID generation.
