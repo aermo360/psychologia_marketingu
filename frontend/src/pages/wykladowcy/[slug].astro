@@ -1,0 +1,137 @@
+---
+// Podstrona wykładowcy: dane wyłącznie z kolekcji `lecturers` w Strapi (te same, które są
+// publicznie na /wykladowcy/) + lista wpisów, których jest autorem. Nie dopisujemy faktów spoza CMS.
+import { getCollection } from "astro:content";
+import { Image } from "astro:assets";
+import Layout from "../../layouts/Layout.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import { IRK_URL } from "../../config/rekrutacja";
+import { findAuthorLecturer, lecturerPath, lecturerSlug } from "../../lib/lecturers";
+
+const SITE = "https://psychologiamarketingu.edu.pl";
+const STRAPI_URL = import.meta.env.PUBLIC_STRAPI_URL || "http://localhost:1337";
+
+export async function getStaticPaths() {
+    try {
+        const ls = await getCollection("lecturers");
+        return ls.map((l: any) => ({ params: { slug: lecturerSlug(l.data.name) }, props: { lecturer: l.data } }));
+    } catch {
+        return [];
+    }
+}
+
+const { lecturer } = Astro.props as { lecturer: any };
+const absolutize = (url: string) => (url.startsWith("http") ? url : `${STRAPI_URL}${url}`);
+const f = lecturer.image?.formats || {};
+const fullImage = lecturer.image?.url ? absolutize(lecturer.image.url) : lecturer.image_url;
+const displayImage = lecturer.image?.url ? absolutize(f.medium?.url || f.large?.url || f.small?.url || lecturer.image.url) : lecturer.image_url;
+const path = lecturerPath(lecturer.name);
+
+let allLecturers: any[] = [];
+let articles: any[] = [];
+try {
+    allLecturers = (await getCollection("lecturers")).map((l: any) => l.data);
+    articles = (await getCollection("articles"))
+        .map((a: any) => a.data)
+        .filter((a: any) => findAuthorLecturer(a, allLecturers)?.name === lecturer.name)
+        .sort((a: any, b: any) => String(b.publish_date || "").localeCompare(String(a.publish_date || "")));
+} catch { /* brak Strapi lokalnie */ }
+
+const others = allLecturers
+    .filter((l) => l.name !== lecturer.name)
+    .sort((a, b) => (a.order || 99) - (b.order || 99));
+
+const plainName = lecturer.name.replace(/^(Dr\s+hab\.\s+|Dr\s+inż\.\s+|Dr\s+)/i, "");
+const desc = `${lecturer.name} — ${lecturer.role}. Wykładowca studiów podyplomowych Psychologia komunikacji marketingowej i zachowań konsumenckich na PWr.`;
+const metaDescription = desc.length > 158 ? desc.slice(0, desc.lastIndexOf(" ", 155)) + "…" : desc;
+
+const jsonLd = [
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": `${SITE}${path}`,
+        "mainEntity": {
+            "@type": "Person",
+            "@id": `${SITE}${path}#person`,
+            "name": lecturer.name,
+            "jobTitle": lecturer.role,
+            ...(lecturer.description ? { "description": lecturer.description } : {}),
+            ...(fullImage ? { "image": fullImage } : {}),
+            "url": `${SITE}${path}`,
+            "worksFor": { "@type": "EducationalOrganization", "@id": `${SITE}/#organization` },
+        },
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": `${SITE}/` },
+            { "@type": "ListItem", "position": 2, "name": "Wykładowcy", "item": `${SITE}/wykladowcy/` },
+            { "@type": "ListItem", "position": 3, "name": lecturer.name, "item": `${SITE}${path}` },
+        ],
+    },
+];
+---
+
+<Layout title={`${plainName} | Kadra PWr – psychologia marketingu`} description={metaDescription} jsonLd={jsonLd}>
+    <Header />
+    <main id="main-content" class="flex-1">
+        <section class="max-w-[1280px] mx-auto px-6 lg:px-20 pt-16 pb-10">
+            <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-sm text-gray-500 mb-8">
+                <a class="hover:text-primary" href="/">Strona główna</a>
+                <span class="material-symbols-outlined text-xs" aria-hidden="true">chevron_right</span>
+                <a class="hover:text-primary" href="/wykladowcy/">Wykładowcy</a>
+                <span class="material-symbols-outlined text-xs" aria-hidden="true">chevron_right</span>
+                <span class="text-gray-900 dark:text-white font-medium" aria-current="page">{lecturer.name}</span>
+            </nav>
+            <div class="grid md:grid-cols-[280px_1fr] gap-10 items-start">
+                {displayImage && (
+                    <div class="w-full max-w-[280px] aspect-[4/5] rounded-2xl overflow-hidden bg-gray-100">
+                        <Image src={displayImage} inferSize widths={[280, 560]} sizes="280px" format="webp" quality={80}
+                            alt={`${lecturer.name} — ${lecturer.role}`} class="w-full h-full object-cover" loading="eager" />
+                    </div>
+                )}
+                <div>
+                    <p class="text-primary text-sm font-bold tracking-widest uppercase mb-3">Wykładowca studiów podyplomowych</p>
+                    <h1 class="text-4xl md:text-5xl font-black tracking-tight text-[#181111] dark:text-white mb-3">{lecturer.name}</h1>
+                    <p class="text-lg font-semibold text-gray-600 dark:text-gray-300 mb-6">{lecturer.role}</p>
+                    {lecturer.description && (
+                        <p class="max-w-3xl text-[#4a3a3a] dark:text-gray-300 text-lg leading-relaxed">{lecturer.description}</p>
+                    )}
+                    <p class="max-w-3xl text-gray-600 dark:text-gray-400 mt-6">
+                        Prowadzi zajęcia na studiach podyplomowych <a class="text-primary font-semibold hover:underline" href="/program/">Psychologia komunikacji marketingowej i zachowań konsumenckich</a> na Politechnice Wrocławskiej.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        {articles.length > 0 && (
+            <section class="max-w-[1280px] mx-auto px-6 lg:px-20 py-10">
+                <h2 class="text-2xl font-black text-[#181111] dark:text-white mb-6">Artykuły autora ({articles.length})</h2>
+                <ul class="grid md:grid-cols-2 gap-x-10 gap-y-3">
+                    {articles.map((a: any) => (
+                        <li><a class="text-[#181111] dark:text-white hover:text-primary font-medium" href={`/blog/${a.slug}/`}>{a.title}</a></li>
+                    ))}
+                </ul>
+            </section>
+        )}
+
+        <section class="max-w-[1280px] mx-auto px-6 lg:px-20 py-10">
+            <h2 class="text-2xl font-black text-[#181111] dark:text-white mb-6">Pozostali wykładowcy</h2>
+            <ul class="flex flex-wrap gap-3">
+                {others.map((l: any) => (
+                    <li><a class="inline-block px-4 py-2 rounded-full border border-[#e6dbdb] dark:border-[#3d2a2a] hover:border-primary hover:text-primary text-sm font-medium" href={lecturerPath(l.name)}>{l.name}</a></li>
+                ))}
+            </ul>
+        </section>
+
+        <section class="max-w-[1280px] mx-auto px-6 lg:px-20 pb-16">
+            <div class="rounded-2xl bg-primary/5 dark:bg-primary/10 border border-primary/20 p-8 md:p-12 flex flex-col md:flex-row gap-6 items-center justify-between">
+                <p class="text-xl font-bold text-[#181111] dark:text-white">Ucz się psychologii marketingu u praktyków i naukowców PWr.</p>
+                <a class="bg-primary hover:bg-red-700 text-white px-8 py-3 rounded-lg font-bold transition-all" href={IRK_URL} target="_blank" rel="noopener noreferrer">Zapisz się w IRK</a>
+            </div>
+        </section>
+    </main>
+    <Footer />
+</Layout>
