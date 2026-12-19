@@ -1,0 +1,175 @@
+{
+  "site": "psychologiamarketingu.edu.pl",
+  "content_type": "generic",
+  "briefs": [
+    {
+      "title": "Psychologia w biznesie: czym jest i gdzie się jej uczyć",
+      "target_keyword": "psychologia w biznesie",
+      "slug": "psychologia-w-biznesie",
+      "content_type": "generic",
+      "language": "pl",
+      "priority": "P1",
+      "search_intent": "informational",
+      "angle": "Edukacyjne wyjaśnienie, czym jest psychologia biznesu i gdzie działa w firmie (zarządzanie, HR, sprzedaż, marketing, decyzje), zakończone uczciwym przeglądem, gdzie się tego uczyć — w tym dwóch różnych kierunków podyplomowych na Politechnice Wrocławskiej",
+      "format": "przewodnik",
+      "word_count_min": 1500,
+      "word_count_max": 2200,
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Czym jest psychologia w biznesie"
+        },
+        {
+          "level": "h2",
+          "text": "Psychologia biznesu a psychologia pracy i organizacji"
+        },
+        {
+          "level": "h2",
+          "text": "Gdzie psychologia działa w firmie"
+        },
+        {
+          "level": "h3",
+          "text": "Zarządzanie, przywództwo i motywacja"
+        },
+        {
+          "level": "h3",
+          "text": "HR i rekrutacja"
+        },
+        {
+          "level": "h3",
+          "text": "Sprzedaż i negocjacje"
+        },
+        {
+          "level": "h3",
+          "text": "Marketing i zachowania konsumentów"
+        },
+        {
+          "level": "h3",
+          "text": "Decyzje menedżerskie i błędy poznawcze"
+        },
+        {
+          "level": "h2",
+          "text": "Kompetencje psychologiczne, które przydają się w biznesie"
+        },
+        {
+          "level": "h2",
+          "text": "Psychologia biznesu — studia: gdzie się tego uczyć",
+          "notes": "Uczciwy przegląd ścieżek: studia magisterskie z psychologii (jedyna droga do zawodu psychologa), studia podyplomowe z psychologii stosowanej w biznesie, kursy i szkolenia. Wskaż, że na Politechnice Wrocławskiej są DWA różne kierunki podyplomowe: (1) osobny kierunek „Psychologia w biznesie” — szerszy, nastawiony na zarządzanie i organizację; podaj tylko nazwę, to że jest prowadzony na PWr, i odeślij po szczegóły na stronę wz.pwr.edu.pl (link zewnętrzny); nie podawaj jego programu, godzin, ceny ani kadry; (2) nasz kierunek „Psychologia komunikacji marketingowej i zachowań konsumenckich” — psychologia zastosowana do marketingu, komunikacji i decyzji klientów. Pokaż, komu pasuje który: menedżer/HR → pierwszy; marketing, sprzedaż, komunikacja marki → nasz. Ton neutralny, bez deprecjonowania tamtego kierunku."
+        },
+        {
+          "level": "h2",
+          "text": "Jak uczymy tego na studiach podyplomowych PWr",
+          "notes": "Krótka sekcja (100–150 słów) o NASZYM kierunku. Fakty (podawaj tylko te): studia podyplomowe Psychologia komunikacji marketingowej i zachowań konsumenckich, Wydział Inżynierii Zarządzania Politechniki Wrocławskiej; 2 semestry, 206 godzin, 76 ECTS; zajęcia całkowicie online, egzamin końcowy stacjonarnie (ustny + prezentacja projektu); 25 przedmiotów + projekt końcowy; limit 30 osób, o przyjęciu decyduje kolejność zgłoszeń; edycja 2026/2027. Przedmioty, które możesz wymienić: Wprowadzenie do psychologii konsumenta, Projektowanie doświadczeń konsumentów, Nowe media i kształtowanie relacji z konsumentem. Link do /program/ i /rekrutacja/."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czym zajmuje się psychologia biznesu?"
+        },
+        {
+          "question": "Czy psychologia w biznesie to to samo co psychologia pracy i organizacji?"
+        },
+        {
+          "question": "Gdzie studiować psychologię biznesu we Wrocławiu?"
+        },
+        {
+          "question": "Czy po studiach podyplomowych z psychologii w biznesie można zostać psychologiem?"
+        }
+      ],
+      "secondary_keywords": [
+        {
+          "keyword": "psychologia biznesu"
+        },
+        {
+          "keyword": "psychologia biznesu studia"
+        },
+        {
+          "keyword": "psychologia w biznesie studia"
+        },
+        {
+          "keyword": "psychologia w zarządzaniu"
+        }
+      ],
+      "key_points": [
+        "Pierwszy akapit (ok. 300 znaków) odpowiada wprost: czym jest psychologia w biznesie — samodzielna definicja pod AI Overview i featured snippet",
+        "Przykłady z polskich firm i realiów rynku, nie tylko anglosaskie",
+        "Sekcja o studiach ma uczciwie rozróżnić dwa kierunki PWr — czytelnik ma wiedzieć, który wybrać, nawet jeśli to nie nasz"
+      ],
+      "must_avoid": [
+        {
+          "text": "Nie przypisuj naszym studiom nazwy „Psychologia w biznesie” ani nie sugeruj, że to ten sam kierunek co Psychologia komunikacji marketingowej i zachowań konsumenckich",
+          "kind": "rule",
+          "reason": "to osobny kierunek PWr z inną kierowniczką"
+        },
+        {
+          "text": "Nie podawaj programu, godzin, ECTS, ceny, terminów ani kadry kierunku „Psychologia w biznesie” — tylko odeślij do wz.pwr.edu.pl",
+          "kind": "rule",
+          "reason": "nie mamy aktualnych danych tamtego kierunku"
+        },
+        {
+          "text": "Nie podawaj ceny naszych studiów ani dat zjazdów",
+          "kind": "rule"
+        },
+        {
+          "text": "Nie zmyślaj statystyk, wyników badań ani cytatów; każdy konkret liczbowy musi mieć źródło z researchu",
+          "kind": "rule"
+        },
+        {
+          "text": "Nie sugeruj, że studia podyplomowe dają uprawnienia psychologa albo tytuł psychologa",
+          "kind": "rule"
+        },
+        {
+          "text": "praktycznymarketing",
+          "kind": "term",
+          "reason": "stara domena"
+        }
+      ],
+      "internal_links": [
+        {
+          "anchor": "błędy poznawcze",
+          "url": "https://psychologiamarketingu.edu.pl/blog/bledy-poznawcze-zakupy-decyzje/",
+          "status": "live"
+        },
+        {
+          "anchor": "psychologia sprzedaży",
+          "url": "https://psychologiamarketingu.edu.pl/blog/psychologia-sprzedazy/",
+          "status": "live"
+        },
+        {
+          "anchor": "employer branding",
+          "url": "https://psychologiamarketingu.edu.pl/blog/employer-branding-doswiadczenie-pracownika/",
+          "status": "live"
+        },
+        {
+          "anchor": "studia podyplomowe z psychologii",
+          "url": "https://psychologiamarketingu.edu.pl/blog/studia-podyplomowe-z-psychologii/",
+          "status": "live"
+        },
+        {
+          "anchor": "program studiów",
+          "url": "https://psychologiamarketingu.edu.pl/program/",
+          "status": "live",
+          "required": true
+        },
+        {
+          "anchor": "rekrutacja",
+          "url": "https://psychologiamarketingu.edu.pl/rekrutacja/",
+          "status": "live"
+        }
+      ],
+      "meta": {
+        "title": "Psychologia w biznesie: czym jest i gdzie studiować",
+        "description": "Psychologia w biznesie wyjaśnia, jak ludzie decydują, współpracują i kupują. Zastosowania w zarządzaniu, HR, sprzedaży, marketingu i gdzie się jej uczyć."
+      },
+      "cta": "Zobacz program studiów podyplomowych z psychologii komunikacji marketingowej na PWr i zapisz się na edycję 2026/2027",
+      "compliance": [
+        "Ton ekspercki uczelni, bez marketingowych superlatywów i wykrzykników",
+        "Odwołania do badań i autorów tylko w zakresie potwierdzonym w researchu"
+      ],
+      "notes": "Wydział Zarządzania PWr (strona wz.pwr.edu.pl) prowadzi osobne studia podyplomowe „Psychologia w biznesie”. Tekst ma zbierać ruch z fraz psychologia w biznesie / psychologia biznesu, ale nie może podszywać się pod tamten kierunek. Uczciwe wskazanie obu kierunków to decyzja właściciela portalu.",
+      "cluster": "K6 Studia",
+      "role": "spoke",
+      "phase": "fala-3"
+    }
+  ]
+}
