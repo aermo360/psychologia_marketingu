@@ -3,25 +3,82 @@ import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import AdmissionsSection from "../components/sections/AdmissionsSection.astro";
+import { IRK_URL, EDITION, RECRUITMENT_END_LABEL } from "../config/rekrutacja";
 
-const breadcrumbs = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://psychologiamarketingu.edu.pl/" },
-        { "@type": "ListItem", "position": 2, "name": "Rekrutacja", "item": "https://psychologiamarketingu.edu.pl/rekrutacja/" },
-    ],
-};
+// Sekcja IRK celuje w frazy „irk pwr”, „pwr irk”, „studia podyplomowe pwr” (GSC, poz. 11–25).
+// Fakty: config/rekrutacja.ts + memory program-source-of-truth.
+const faqs = [
+    {
+        q: "Czym jest IRK PWr?",
+        a: "IRK to Internetowa Rejestracja Kandydatów Politechniki Wrocławskiej (irk.usos.pwr.edu.pl). Zakładasz w niej jedno konto kandydata, uzupełniasz dane i zapisujesz się na wybrane studia — także podyplomowe.",
+    },
+    {
+        q: "Jak zapisać się w IRK na studia podyplomowe z psychologii marketingu?",
+        a: `Załóż konto w IRK PWr, uzupełnij kwestionariusz kandydata, a potem przejdź do oferty studiów podyplomowych ${EDITION} i wybierz kierunek Psychologia komunikacji marketingowej i zachowań konsumenckich. Najprościej skorzystać z linku „Zapisz się w IRK” na tej stronie — prowadzi bezpośrednio do tego kierunku.`,
+    },
+    {
+        q: `Do kiedy trwa rekrutacja na edycję ${EDITION}?`,
+        a: `Zapisy w pierwszej turze trwają od 1 grudnia 2026 do ${RECRUITMENT_END_LABEL}. Limit wynosi 30 osób, a o przyjęciu decyduje kolejność zgłoszeń.`,
+    },
+    {
+        q: "Czy sam zapis w IRK wystarczy?",
+        a: "Nie. Po zapisie IRK generuje podanie, które trzeba wydrukować i podpisać. Komplet dokumentów (podanie, odpis dyplomu, dwa zdjęcia) dostarczasz w terminie do Działu Kształcenia PWr — osobiście lub pocztą.",
+    },
+    {
+        q: "Ile kosztują te studia podyplomowe na PWr?",
+        a: "Opłata za całe studia (2 semestry) wynosi 7600 zł.",
+    },
+    {
+        q: "Czy na PWr są studia podyplomowe online?",
+        a: "Tak — Psychologia komunikacji marketingowej i zachowań konsumenckich odbywa się w 100% online. Na Uczelnię przyjeżdżasz tylko raz, na egzamin końcowy.",
+    },
+];
+
+const jsonLd = [
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://psychologiamarketingu.edu.pl/" },
+            { "@type": "ListItem", "position": 2, "name": "Rekrutacja", "item": "https://psychologiamarketingu.edu.pl/rekrutacja/" },
+        ],
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": faqs.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
+    },
+];
 ---
 
 <Layout
-    title="Rekrutacja — studia podyplomowe PWr | Psychologia marketingu"
-    description="Rekrutacja na studia podyplomowe Psychologia komunikacji marketingowej PWr — wymagania, zapis krok po kroku, opłata 7600 zł. Edycja 2026/2027."
-    jsonLd={breadcrumbs}
+    title={`Rekrutacja przez IRK PWr ${EDITION} | Studia podyplomowe`}
+    description={`Rekrutacja ${EDITION} na studia podyplomowe PWr przez IRK: jak założyć konto, zapisać się i złożyć dokumenty. Zapisy do ${RECRUITMENT_END_LABEL}, opłata 7600 zł.`}
+    jsonLd={jsonLd}
 >
     <Header />
     <main id="main-content" class="flex-1">
         <AdmissionsSection />
+
+        <section class="max-w-[1280px] mx-auto px-6 lg:px-20 py-12">
+            <h2 class="text-3xl font-black tracking-tight text-[#181111] dark:text-white mb-4">IRK PWr — rejestracja na studia podyplomowe</h2>
+            <p class="max-w-3xl text-gray-600 dark:text-gray-300 leading-relaxed mb-8">
+                Na wszystkie studia podyplomowe Politechniki Wrocławskiej zapisujesz się przez system IRK. Poniżej odpowiedzi na pytania, które najczęściej padają przy zapisie na edycję {EDITION}.
+                Jeśli wolisz studiować zdalnie, zobacz też <a class="text-primary font-semibold hover:underline" href="/studia-online/">studia podyplomowe online na PWr</a>.
+            </p>
+            <div class="grid gap-4 max-w-3xl">
+                {faqs.map((f) => (
+                    <details class="group bg-white dark:bg-[#1a0c0c] border border-[#e6dbdb] dark:border-[#3d2a2a] rounded-xl p-5">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-[#181111] dark:text-white list-none">
+                            {f.q}
+                            <span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                        </summary>
+                        <p class="mt-3 text-gray-600 dark:text-gray-300 leading-relaxed">{f.a}</p>
+                    </details>
+                ))}
+            </div>
+            <a class="inline-block mt-8 bg-primary hover:bg-red-700 text-white px-8 py-3 rounded-lg font-bold transition-all" href={IRK_URL} target="_blank" rel="noopener noreferrer">Zapisz się w IRK</a>
+        </section>
     </main>
     <Footer />
 </Layout>
