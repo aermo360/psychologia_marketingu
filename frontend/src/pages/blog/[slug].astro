@@ -4,6 +4,8 @@ import Layout from "../../layouts/Layout.astro";
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 import { getCollection } from "astro:content";
+import { addInternalLinks } from "../../lib/internalLinks";
+import { AUTHOR_KEYWORD_BY_SLUG, findAuthorLecturer, lecturerPath } from "../../lib/lecturers";
 import sanitizeHtml from "sanitize-html";
 
 // Public base for media <img src> shown in the browser. PUBLIC_STRAPI_URL is the
@@ -142,6 +144,8 @@ const stripRemaining = (html: string): string =>
 let cleanContent = safeContent;
 for (const [from, to] of PROMO_REWRITES) cleanContent = cleanContent.split(from).join(to);
 cleanContent = stripRemaining(cleanContent);
+// Linki wewnętrzne do innych wpisów i hubów (frazy w src/lib/internalLinks.ts)
+cleanContent = addInternalLinks(cleanContent, slug || "", new Set(articles.map((a) => a.slug)));
 
 // --- Author: article fields, falling back to the matching lecturer (default Arkadiusz Morawski) ---
 let lecturers: any[] = [];
@@ -152,24 +156,13 @@ const resolveLecturerImage = (l: any): string => {
     if (l?.image?.url) return l.image.url.startsWith("http") ? l.image.url : `${STRAPI_URL}${l.image.url}`;
     return l?.image_url || "";
 };
-// Per-slug author (matched against lecturer names, diacritic-safe); default Arkadiusz Morawski.
-// A CMS `author_name` still wins if set on the article.
-const AUTHOR_KEYWORD_BY_SLUG: Record<string, string> = {
-    "zasady-cialdiniego-marketing": "krzy",
-    "psychologia-konsumenta-decyzje-zakupowe": "krzy",
-    "storytelling-marketingu-relacje-klientami": "krzy",
-    "marketing-behawioralny-analiza-zachowan": "krzy",
-    "bledy-poznawcze-zakupy-decyzje": "krzy",
-    "psychologia-marketingu-umysl-klienta": "krzy",
-};
 const authorKeyword = AUTHOR_KEYWORD_BY_SLUG[article.slug || ""] || "moraw";
 const fallbackAuthorName = authorKeyword === "krzy" ? "Dr Mirosława Krzyścin" : "Arkadiusz Morawski";
-const authorLecturer = lecturers.find((l: any) =>
-    article.author_name ? l?.name === article.author_name : (l?.name || "").toLowerCase().includes(authorKeyword)
-);
+const authorLecturer = findAuthorLecturer(article, lecturers);
 const authorName = article.author_name || authorLecturer?.name || fallbackAuthorName;
 const authorRole = article.author_role || authorLecturer?.role || "";
 const authorBio = article.author_bio || authorLecturer?.description || "";
+const authorUrl = authorLecturer ? lecturerPath(authorLecturer.name) : "/wykladowcy/";
 const authorImg = safeImageUrl(article.author_image_url) || safeImageUrl(authorLecturer ? resolveLecturerImage(authorLecturer) : "");
 
 // --- Table of contents: inject ids into <h2> and collect entries ---
@@ -223,7 +216,11 @@ const firstPara = cleanContent.match(/<p[^>]*>([\s\S]*?)<\/p>/i);
 const autoDesc = firstPara
     ? truncateDescription(firstPara[1].replace(/<[^>]+>/g, ""))
     : undefined;
-const metaDescription = (article.excerpt && article.excerpt.trim()) || autoDesc || undefined;
+// Excerpt z SenseAI ma czesto 260–300 zn. (Google ucina ok. 155), wiec tez go przycinamy.
+// Pelny excerpt zostaje na karcie wpisu w /blog/.
+const metaDescription = (article.excerpt && article.excerpt.trim())
+    ? truncateDescription(article.excerpt, 158)
+    : autoDesc || undefined;
 
 // Related articles: same category first, then fill with others
 const relatedArticles = articles
@@ -260,7 +257,7 @@ const articleSchema: Record<string, any> = {
             ...(authorRole ? { "jobTitle": authorRole } : {}),
             ...(authorBio ? { "description": authorBio } : {}),
             ...(authorImg ? { "image": authorImg } : {}),
-            "url": "https://psychologiamarketingu.edu.pl/wykladowcy/",
+            "url": `https://psychologiamarketingu.edu.pl${authorUrl}`,
         },
     } : {}),
     "publisher": {
@@ -375,8 +372,8 @@ const jsonLd = [articleSchema, breadcrumbs, ...(faqSchema ? [faqSchema] : [])];
                         {authorBio && (
                             <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">{authorBio}</p>
                         )}
-                        <a class="inline-flex items-center gap-1 text-sm text-primary font-semibold mt-3 hover:gap-2 transition-all" href="/wykladowcy/">
-                            Poznaj całą kadrę <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                        <a class="inline-flex items-center gap-1 text-sm text-primary font-semibold mt-3 hover:gap-2 transition-all" href={authorUrl}>
+                            {authorLecturer ? "Profil autora" : "Poznaj całą kadrę"} <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
                         </a>
                     </div>
                 </div>
