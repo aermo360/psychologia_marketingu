@@ -16,6 +16,7 @@ const LINK_TARGETS: Target[] = [
     { href: "/marketing-behawioralny/", phrases: ["studi* z marketingu behawioralnego"] },
     { href: "/studia-online/", phrases: ["studi* podyplomow* online", "studi* online"] },
     // Wpisy — najpierw frazy wielowyrazowe, które zawierają inne frazy
+    { href: "/blog/psychologia-w-biznesie/", slug: "psychologia-w-biznesie", phrases: ["psychologi* w biznesie", "psychologi* biznesu"] },
     { href: "/blog/heurystyki-nielsena/", slug: "heurystyki-nielsena", phrases: ["heurystyk* nielsena"] },
     { href: "/blog/perswazja-a-manipulacja/", slug: "perswazja-a-manipulacja", phrases: ["perswazj* a manipulacj*", "manipulacj*"] },
     { href: "/blog/studia-podyplomowe-z-psychologii/", slug: "studia-podyplomowe-z-psychologii", phrases: ["studi* podyplomow* z psychologii"] },
